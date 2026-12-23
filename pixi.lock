@@ -26,15 +26,15 @@ environments:
       - conda: https://conda.anaconda.org/bioconda/linux-64/bioconductor-s4vectors-0.48.0-r45h01b2380_1.conda
       - conda: https://conda.anaconda.org/bioconda/linux-64/bioconductor-sparsearray-1.10.8-r45h01b2380_0.conda
       - conda: https://conda.anaconda.org/bioconda/linux-64/bioconductor-xvector-0.50.0-r45h01b2380_0.conda
-      - conda: https://conda.anaconda.org/bioconda/linux-64/entrez-direct-25.3-he881be0_0.conda
+      - conda: https://conda.anaconda.org/bioconda/linux-64/entrez-direct-26.0-h1079eea_0.conda
       - conda: https://conda.anaconda.org/bioconda/linux-64/fastp-1.3.6-h43da1c4_0.conda
-      - conda: https://conda.anaconda.org/bioconda/linux-64/htslib-1.23.1-h633afcb_0.conda
+      - conda: https://conda.anaconda.org/bioconda/linux-64/htslib-1.24-ha79157c_0.conda
       - conda: https://conda.anaconda.org/bioconda/linux-64/perl-alien-build-2.84-pl5321h7b50bb2_1.tar.bz2
       - conda: https://conda.anaconda.org/bioconda/linux-64/perl-alien-libxml2-0.17-pl5321h577a1d6_1.tar.bz2
       - conda: https://conda.anaconda.org/bioconda/linux-64/perl-xml-libxml-2.0210-pl5321hf886d80_0.tar.bz2
-      - conda: https://conda.anaconda.org/bioconda/linux-64/samtools-1.23.1-ha83d96e_0.conda
+      - conda: https://conda.anaconda.org/bioconda/linux-64/samtools-1.24-h9dcdb79_1.conda
       - conda: https://conda.anaconda.org/bioconda/linux-64/sra-tools-3.4.1-2_linux_64.conda
-      - conda: https://conda.anaconda.org/bioconda/linux-64/star-2.7.11b-h5ca1c30_8.conda
+      - conda: https://conda.anaconda.org/bioconda/linux-64/star-2.7.11b-h5814d7d_9.conda
       - conda: https://conda.anaconda.org/bioconda/linux-64/subread-2.1.1-h577a1d6_0.tar.bz2
       - conda: https://conda.anaconda.org/bioconda/noarch/bioconductor-biocgenerics-0.56.0-r45hdfd78af_2.conda
       - conda: https://conda.anaconda.org/bioconda/noarch/bioconductor-matrixgenerics-1.22.0-r45hdfd78af_1.conda
@@ -62,9 +62,9 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/c-compiler-1.11.0-h4d9bdce_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/cairo-1.18.4-he90730b_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/cffi-2.1.0-py313hf46b229_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/cmake-4.4.0-hc85cc9f_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/cmake-4.5.1-hff7ac6b_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/conda-gcc-specs-14.3.0-he8ccf15_19.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/curl-8.21.0-hae6b9f4_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/curl-8.23.0-ha042cf0_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/dav1d-1.2.1-hd590300_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/dbus-1.16.2-h24cb091_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/debugpy-1.8.21-py313h5d5ffb9_0.conda
@@ -116,7 +116,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libbrotlienc-1.2.0-hb03c661_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libcblas-3.11.0-8_hfef963f_mkl.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libcups-2.3.3-h7a8fb5f_6.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libcurl-8.21.0-hae6b9f4_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libcurl-8.23.0-ha042cf0_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libde265-1.1.1-h171cf75_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libdeflate-1.25-h17f619e_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libdrm-2.4.127-hb03c661_0.conda
@@ -124,7 +124,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libegl-1.7.0-ha4b6fd6_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libegl-devel-1.7.0-ha4b6fd6_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libev-4.33-hd590300_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.8.1-hecca717_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.11.0-hd2095e1_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libffi-3.5.2-h3435931_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.14.3-ha770c72_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.14.3-h73754d4_0.conda
@@ -163,7 +163,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libopengl-1.7.0-ha4b6fd6_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libpciaccess-0.19-hb03c661_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libpng-1.6.58-h421ea60_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libpsl-0.22.0-hd9031aa_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libpsl-0.23.1-hd9e3e90_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libraw-0.22.1-h074291d_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/librsvg-2.62.3-h4c96295_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/librttopo-1.1.0-h46dd2a8_20.conda
@@ -588,20 +588,16 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/02/be/5d2d47b1fb58943194fb59dcf222f7c4e35122ec0ffe8c36e18b5d728f0b/tblib-3.2.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/07/42/2c3ac59253ae8892b6f307875263dd23dc875cdf732d3aea40d6d41fb7cb/triton-3.7.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/07/f8/41db9de19d7987d6b04715a02b3b40aea467000275d9d758ffaa31af7d50/pydantic_core-2.46.4-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/0b/36/b6071368b4392e4609b8208e6026042e592ade72c37a68c9b3b196e95e2f/harmonypy-2.1.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/0b/9c/ea437a043c3c78179199ad783ef71e3ad421baee4c49630cba3d74ff2c26/numba_cuda-0.28.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
-      - pypi: https://files.pythonhosted.org/packages/0b/d7/1959b9648791274998a9c3526f6d0ec8fd2233e4d4acce81bbae76b44b2a/python_dotenv-1.2.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/0c/d5/c5db1ea3394c6e1732fb3286b3bd878b59507a8f77d32a2cebda7d7b7cd4/donfig-0.8.1.post1-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/0d/9c/15595ef2944c7f6c6740dc2501409972082ef1d512f9a9f9b24e091207a2/harmonypy-2.0.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/0e/54/737755c0a91558364b9200702c3c9c15d70ed63f9b98a2c32f1c2aa1f3ba/llvmlite-0.46.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/10/b9/fd41f1f6af13a1a1212a06bb377b17762feaa6d656947bf666f76300fc05/statsmodels-0.14.6-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/10/bd/c038d7cc38edc1aa5bf91ab8068b63d4308c66c4c8bb3cbba7dfbc049f9c/pyparsing-3.3.2-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/12/ff/94bc1aea7cba8bd6559469732408d6699c71077a495068141fcf9eb1f0dc/pydeseq2-0.5.4-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/14/57/cadae518579a25ce6f68e71a9570c7063fc23b26d7e8c51f57f777713b85/scvi_tools-1.5.0.post1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/15/07/284f757f63f8a8d69ed4472bfd85122bd086e637bf4ed09de572d575a693/pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/15/ff/63ad96f98eb58a742b1a20d80f21da88924405910149950b912368150468/wrapt-2.2.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/18/23/6db3aba46864aee357ab2415135b3fe3da7e9f1fa0221fa2a86a5968099c/cuda_bindings-13.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/1b/98/f63318ccbe75c810011fe9233884c5d348d94d90005de1b79e5f93bef9c0/umap_learn-0.5.12-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/1b/d7/9f8c46f619b9e38a60fb453d67c1d522f3be5cb8ab8476e100eb50750443/gseapy-1.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/1c/0a/72dbe8b0ee40b9ed88fda1aa4405d10cc2be66736ec567c06855ece32b0c/anndata-0.13.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1f/88/8dab5de10c638c083772a6be83a3d8106ced492f74a928c8693638e5bb50/scikit_learn-1.9.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
@@ -612,8 +608,8 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/24/18/d8544811ab076f876c4892b3714f5b0dad335e1dc33aef826df431b8325d/plotly-6.9.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/24/99/4772b8e00a136f3e01236de33b0efda31ee7077203ba5967fcc76da94d65/texttable-1.7.0-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/25/f4/ead6e0e37209b07c9baa3e984ccdb0348ca370b77cea3aaea8ddbb097e00/lightning_utilities-0.15.3-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/26/4e/6ea4f4888657aac019f0660b81923e7feaca83936bb3568d228d21d76d17/pyranges-0.1.7-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/27/02/0862c9eccb84cb88dbabe6e4de159e8dc53c9a9d900b6929d7b24fe24931/pyfaidx-0.8.2-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/29/65/2d75de27c4daa2f07e02ffae0dd58a6cb2df153f6a932946df62fcb1f08f/anndata2ri-2.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2a/2d/d4bf65e47cea8ff2c794a600c4fd1273a7902f268757c531e0ee9f18aa58/pooch-1.9.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2b/0a/7b98e1e119878a27ba8618ca1e18b14f992ff1eda40f47bccccf4de44121/kiwisolver-1.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/2b/3f/7d40348c7067242da1af775f0f2ad9bb599ac01d2a94f1c0b05ed62b1812/pywgcna-2.2.1.tar.gz
@@ -621,35 +617,36 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/31/5f/567fa047076d32d321bdafa248905a7186d2acee4916b046b11417af10d9/python_igraph-1.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/32/46/9cb0e58b2deb7f82b84065f37f3bffeb12413f947f9388e4cac22c4621ce/sortedcontainers-2.4.0-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/32/d5/f9a850d79b0851d1d4ef6456097579a9005b31fea68726a4ae5f2d82ddd9/threadpoolctl-3.6.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/34/f1/4a07318711eeb3a27c62c916751ca45f18df6b0891d18aba68ffd9c18a76/polars_runtime_32-1.43.1-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/33/ef/6d27fc118f58cb24886da413545a7efb0853d405fddbfd8b2d9ac09fbed4/jupyterlab_widgets-3.0.17-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/34/95/40e17e20046b7bc820d29d09ae84ec157ec8dd6e6f6cd722626292c31b2e/widgetsnbextension-4.0.16-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/37/4b/cd2eec9642781a8f5b2fb9994e3933a7b259ab18e9d49aeede9b5acf6311/tensorboard-2.21.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/38/2e/21a3ede87f0bf82d6c7bcb90480d50a6490eb974c6ab20881188e440957c/simplejson-4.1.1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/3b/3d/2970b27a11ae17fb2d353e7a179763a2fe6f37d6d2a9f4d40104a2f132e9/stdlib_list-0.12.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/3f/0e/fa3b193432cfc60c93b42f3be03365f5f909d2b3ea410295cf36df739e31/widgetsnbextension-4.0.15-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/40/7b/639411281256c84e8111bf6cb9676c44dbf5d8ad4cb042f4359b7e7b9e74/formulaic_contrasts-1.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/41/5b/058db09c45ba58a7321bdf2294cae651b37d6fec68117265af90cde043b0/legacy_api_wrap-1.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/42/e8/14b5853ebefd5b37723ef365c5318a30ce0702d39057eaa8d7d76392859d/numba-0.64.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/44/8e/250fab1cafeea43f4eb11f1d64cd6313f639965ff62cb0d9da3883655781/docrep-0.3.2.tar.gz
+      - pypi: https://files.pythonhosted.org/packages/49/78/632c5ece564ce7bdff3015f28bcc0048e65c00ecc718eef0ed61edd36487/scvi_tools-1.5.3-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/49/ef/fa0c261c9c27d4c31c6565923040510bc61195b4c1642cdc568b8320919b/pydeseq2-0.7.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/49/fa/391e437a34e55095173dca5f24070d89cbc233ff85bf1c29c93248c6588d/imageio-2.37.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/4a/da/b4dbe129f941afe1c24a09ba53521b78875626763d96414798a74763282f/cuda_python-13.2.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/4b/32/e0f13a1c5b0f8572d0ec6ae2f6c677b7991fafd95da523159c19eff0696a/contourpy-1.3.3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/4d/23/e07609cd8925393b2eca3f5b3d25be63e4c919fe777f3f86258fe265df56/gseapy-1.3.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/4f/b0/b6479739f9fc716784a71008322974f3a008c4203d6fff0653050fa93e45/pyvis-0.3.1.tar.gz
+      - pypi: https://files.pythonhosted.org/packages/51/6d/3014112c7f717d1253223faa13b6db3ac3a64ed00ab2a3bc1b942bc9cdd4/polars-1.44.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/54/20/6aa79ba3570bddd1bf7e951c6123f806751e58e8cce736bad77b2cf348d7/logistro-2.0.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/55/0d/483666c65fd8c5c02d3093e27bcec955b0c69e1c9ec1c6629fbdf020b803/sccomposite-1.0.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/56/6d/0d9848617b9f753b87f214f1c682592f7ca42de085f564352f10f0843026/ipywidgets-8.1.8-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/55/d4/be043cce5bb6f00a34d214432dfb2d052da5a43094f140f26f4f8d97ab7f/sorted_nearest-0.0.42.tar.gz
       - pypi: https://files.pythonhosted.org/packages/57/5b/28365212062939d213802e5e5fe855cdb231e1c2a93254ba1690066504e3/xarray-2026.7.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/58/0a/a10b45aab35b175aded078a462dc8d0c698f5b13946e7cb0869097b78bb6/absl_py-2.5.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/58/6d/23037a7081a15c2ddfcd788194996bafe5c4cee8532d7e23d5e5beebcfbe/pingouin-0.6.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/5d/40/e1e72872c6354b306daef1703549e8e83b4d43cfea356311bf722a043752/setuptools-83.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/5e/d7/6893c9c2a52e4bcbeca2a2bf2aee970a686cc7bf555f97db13b00f35250e/session_info2-0.4.1-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/5f/a3/cbf1039c0e0cb1f2cab13deb5cd3e44ecdba17952d3134e5a5ce97330468/scikit_misc-0.5.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
-      - pypi: https://files.pythonhosted.org/packages/5f/dd/0c6a5a36ec132665f85e5e33f0480b58cf5aa8af8fbe1d5971410d789558/ncls-0.0.70.tar.gz
       - pypi: https://files.pythonhosted.org/packages/60/02/be4a57b60c7149b55b9e3b3c13f609cd8eb5307c751f22bd8fb8d262e75b/filelock-3.29.7-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/60/d1/38f3a3405989a89ac18390803e70c6ad7c7760da4f9b83cbeca0c44a0c72/python_dotenv-1.2.4-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/61/1c/fb143b20246a5bc7ed90210dc96a17f1c716ae3cce016c25349e685020d8/reactome2py-3.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/61/21/99169dc3aa66d8fc3eaae7b69fbeaa57a672a71586364069211b7e57e08c/cuda_core-0.7.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/69/b6/139d9df6d0f7bd289a9a6286cecfff999e41c36865515d7fdb56b7b32a14/rapids_logger-0.2.3-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-      - pypi: https://files.pythonhosted.org/packages/6b/a4/bd8ad7d1cf66268219f282d4268b6ba73f8ff51c5fba2c9663adab103615/sorted_nearest-0.0.41.tar.gz
       - pypi: https://files.pythonhosted.org/packages/71/e7/40fb618334dcdf7c5a316c0e7343c5cd82d3d866edc100d98e29bc945ecd/partd-1.4.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/77/c1/6e422f34e569cf8e18df68d1939c81c099d2b61e4f7d9621c8a77560799c/pydantic_settings-2.14.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/78/b6/6307fbef88d9b5ee7421e68d78a9f162e0da4900bc5f5793f6d3d0e34fb8/annotated_types-0.7.0-py3-none-any.whl
@@ -663,7 +660,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/81/59/208f71d70ddc6184f79b8c6d87d46eb7d7b12c19186a817dec9c9c3f3693/tifffile-2026.6.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/83/11/00d3c3dfc25ad54e731d91449895a79e4bf2384dc3ac01809010ba88f6d5/seaborn-0.13.2-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/83/89/35ea267fb12e608529f0df315aff200171e555623cb38b2e4444592ce872/pyranges-0.1.4-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/86/16/1a8fd2b19544b84575cf84ef7aa3ad4c173b756d5f087c91f85d1b295777/array_api_compat-1.15.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/88/0a/469e2bd01be1490336e6c8707386845655d59261543315778a3ccc7e8019/zarr-3.2.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/88/39/799be3f2f0f38cc727ee3b4f1445fe6d5e4133064ec2e4115069418a5bb6/cloudpickle-3.1.2-py3-none-any.whl
@@ -671,12 +667,15 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/8a/a1/8d812e53a5da1687abb10445275d41a8b13adb781bbf7196ddbcf8d88505/lazy_loader-0.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/8b/4d/5740c27110b83634d8491c3b5facf0111b3e554c3164f4fb953be9bddaf6/pytorch_lightning-2.6.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/8c/7b/1fc1c09cc0756cf25861a3be10565915953876da48bb228fb9a672b20a42/cachetools-7.1.4-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/8f/3f/a886e56baf8eda3d9780949d2b14a0276fc7ffebaea0714366e60810189c/muon-0.2.2-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/8f/78/84ae36d012e38bddf2de9406866debc1da616bf3acdfaa64ea30ec879b32/mudata-0.4.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/8f/eb/461d5f167b6f5c7d97696f397c82f82e3480e003fce3f0a1cd1dd26e2eb2/typeguard-4.6.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/93/8c/2e650f2afeb7ee576912636c23ddb621c91ac6a98e66dc8d29c3c69446e1/werkzeug-3.1.8-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/99/55/db07de81b5c630da5cbf5c7df646580ca26dfaefa593667fc6f2fe016d2e/tabulate-0.10.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/9b/2a/2a97c4c97c28058ef7cb8cc0894dd40ef3a69b1d2c5a0c2fc94e6db83ec7/memoir-0.0.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/9e/b9/a6d8bb7d228940f01885bd9f327ab7f9d366a9be775c4bf366bf9d9477ae/kaleido-1.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/a0/d9/88cc0cf807e96e2b24d564ea76513f5e76107b9010087f502c741d452934/anndata2ri-3.1.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/a1/08/dca0082dd2a194acb93e5457e73455388e2e2ca464a2672449a9ddbb679d/orjson-3.11.9-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/a1/7b/fd3c7a09649aea9da1d3587aea624d8f9b29963dfd84a1bdb2aa93b36dac/jsonpickle-4.1.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/a1/d3/20a61a248feb1249cd81f83ce731f0bdf5170ed96a08a298f7081cda9e90/interface_meta-2.0.1-py3-none-any.whl
@@ -687,7 +686,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/a5/9d/3584b9984ca4c047aea75214ce1a4c4c73d849bd71b604264b7f5653f8a8/numpy-2.4.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/a8/a2/ac3aad5c77f85f47890dd929b2690c2ba3794ebcbb5384c19aa28d222066/treelite-4.7.0-py3-none-manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/ab/8a/18d4ff2c7bd83f30d6924bd4ad97abf418488c3f908dea228d6f0961ad68/ml_collections-1.1.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/ab/b5/36c712098e6191d1b4e349304ef73a8d06aed77e56ceaac8c0a306c7bda1/jupyterlab_widgets-3.0.16-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/b2/e6/94145d714402fd5ade00b5661f2d0ab981219e07f7db9bfa16786cdb9c04/pynndescent-0.6.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/b3/81/4da04ced5a082363ecfa159c010d200ecbd959ae410c10c0264a38cac0f5/markdown_it_py-4.2.0-py3-none-any.whl
@@ -697,11 +695,11 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/b9/dc/6d709bcf8fed7611d8a510aeed23b0436cf6db5b61e63c8eb8451eb0d4d8/distributed-2026.1.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ba/6c/ff8bf52315064dbeb55cb5067e191120a5b2e58bb648d0d34cf7969dc2c2/choreographer-1.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/bd/98/ef2b6fe2903e377cbe870c3b2800d62552f1e3dbe81ce49e1923c53d1c5c/h5py-3.16.0-cp313-cp313-manylinux_2_28_x86_64.whl
-      - pypi: https://files.pythonhosted.org/packages/c0/53/06e32c4a6431efd4df0ff4465777c635809f5811e78de8d5f5f4b931f50c/muon-0.1.7-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/c2/e9/fd490dce621b6777856abb26084f4b870f3cc0ae4abd15d75617e07ae49d/scikit_misc-0.5.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
+      - pypi: https://files.pythonhosted.org/packages/c3/55/298e9b3b864a198234997e87a1471c1b17d7f3546ace6d18fb5cf1ce24b2/ipywidgets-8.1.9-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c3/a2/c7f6ebf546f8f644edf0f999aa98ece106986a77a7b922316bf6414ff825/torchmetrics-1.9.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c4/e6/d359fdd37498e74d26a167f7a51e54542e642ea47181eb4e643a69a066c3/numcodecs-0.16.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/c5/c4/f6b7c0ec5241a2bde90c7ba1eca6ba44f8488bcedafe9072c79593015ec0/session_info-1.0.1-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/cd/d7/324b9bdd6fa89fefb4765494dd20d76c06d0f4f0aa8e46233e122c9f9f21/scverse_misc-0.1.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ce/36/0b805d8c485f872f65a509cbe3b58a5d0d17bee855333b54a150c79d3061/fonttools-4.63.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/ce/42/b468aec74a0354b34c8cbf748db20d6e350a68a2b0912e128cabee49806c/google_crc32c-1.8.0-cp313-cp313-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/d2/53/8fc9b0cdc5b7f62746e6a01b85b6461e5ae27f871010a5fcf8fa6950766d/cuda_pathfinder-1.5.6-py3-none-any.whl
@@ -714,26 +712,28 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/de/1f/77fa3081e4f66ca3576c896ae5d31c3002ac6607f9747d2e3aa49227e464/markdown-3.10.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/e4/be/5b3cfe508bfab6761414ff944e3366eb13be4fd71efcd69450f89ba39f43/protobuf-7.35.1-cp310-abi3-manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/e5/22/4222d7ddf3da30f363edaa98e329c2bce6c65497c9cb2810931c8b2c0fbc/fsspec-2026.6.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/e6/49/3cdde968eafa66e848b034675994d9cc693a45f9b1132de3011676b86474/rapids_singlecell_cu13-0.15.2-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/e6/db/1d45fc908dab926fe572c7f523ec7a20cb672e1451dc0c8bf9c542c0997d/snapatac2-2.10.0-cp313-cp313-manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/e7/c5/fca7144236b6fa3279d0fb3172b32576c5ad8b84a63b9432ad6592d24847/lightning-2.6.5-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/e9/24/ed9982657c446dd5491b089370eea196725673570cfc61f7225a9fdd7ef0/polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/e9/4b/9cc373120658a2516aa5f6dcdde631c95d714b876d29ad8f8e009d793f3f/dask-2026.1.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/e9/e4/b648ac3267001e1582e0b6ffc22b16dada83e206d783115992e83a07773f/scanpy-1.12.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/ea/26/d56ed48a917f06a997f738140bde92150c0fed4d5571653044c4abbe2292/scverse_misc-0.1.10-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ea/28/aad6d6b63085766c994cf50f2e1f7bd514bd20eb149ad15477db8339420a/fast_array_utils-1.4.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/eb/69/0622c51819e36f51a1f28b21ca7f2d973ddb81d3bdf807c23181c90f07e2/ncls-0.0.71.tar.gz
       - pypi: https://files.pythonhosted.org/packages/ec/dd/96da98f892250475bdf2328112d7468abdd4acc7b902b6af23f4ed958ea0/pytz-2026.2-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ed/37/def183a2a2c8619d92649d62fe0622c4c6c62f60e4151e8fbaa409e7d5ab/pyro_ppl-1.9.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ef/82/7a9d0550484a62c6da82858ee9419f3dd1ccc9aa1c26a1e43da3ecd20b0d/natsort-8.4.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f1/70/ba4b949bdc0490ab78d545459acd7702b211dfccf7eb89bbc1060f52818d/patsy-1.0.2-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f1/ef/19390fa617d0417dd432d14a10eb5735a5513d7b6aebb357b10900d42af8/statannotations-0.7.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f3/6c/2557c1a889363072fbf2285ecd0e8c44860d4dbd60f017a32537c5b863e2/grpcio-1.82.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
-      - pypi: https://files.pythonhosted.org/packages/f3/7c/d74a56d5afae8e91924aad91cba621b286a05307e88569ecab666b3055b3/polars-1.43.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/f3/b4/b855a08195794af6cc6c5106b0ce136b72de889ec0ae4ccc94c479f568d2/rapids_singlecell_cu13-0.18.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/f4/4e/afc8c31605cb8be1d3bb4438c4d979daa104dab6306cd2b87abe9c3a7299/narwhals-2.23.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/f6/af/e8fe5fb136f51e2b01678b92cb4106d10d8cd68ec147ead2e7cb0ac75398/scipy-1.18.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/f7/62/de5bdd77d935331f4f802edc11e4d82950f642caad6cb2f949837b8560e2/pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-      - pypi: https://files.pythonhosted.org/packages/f8/15/bdda076de129fce9fa06993d3f1a6b7a68fcd3d48d32e970c6f18be6e88c/mudata-0.3.10-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/fb/12/5911ae3eeec47800503a238d971e51722ccea5feb8569b735184d5fcdbc0/toolz-1.1.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/fb/e2/79c688af8b210d232694e31e59da9f6ec747bae31c3f5946e4e9b98860d5/click-8.4.2-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/fc/35/738c2a5db160e58c90ab0ad73f77ad1c1f82fa7e2dbaca01b5a04dbc1c00/pingouin-0.7.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/fc/75/0576b03f7889ad25b5385b4f6c69e0543713425a6f193b056c9b0a2e65ce/formulaic-1.2.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/fc/81/957ae78e6398460a7230b0eb9b8f1cb954c5e913e868e48d89324c68cec7/pyro_api-0.1.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/fd/7b/122376b1fd3c62c1ed9dc80c931ace4844b3c55407b6fb2d199377c9736f/pydantic-2.13.4-py3-none-any.whl
@@ -1011,15 +1011,16 @@ packages:
   purls: []
   size: 641687
   timestamp: 1770628594641
-- conda: https://conda.anaconda.org/bioconda/linux-64/entrez-direct-25.3-he881be0_0.conda
-  sha256: f499a239d4af1c73622107468ea665e6eecf12815d9bbd7a4f80ddf50bed3599
-  md5: 3705dffd926a633ce966a8aec3e15c0b
+- conda: https://conda.anaconda.org/bioconda/linux-64/entrez-direct-26.0-h1079eea_0.conda
+  sha256: 611734d6067084d12a4f5e2a3376ff1a47737d7e563d53677e7ee7d9e6472640
+  md5: eb37fd2fbf2bc8192c550999a3bbc5c3
   depends:
+  - __glibc >=2.17,<3.0.a0
   - wget
   license: Public Domain
   purls: []
-  size: 16056545
-  timestamp: 1775877974462
+  size: 16111403
+  timestamp: 1785702946517
 - conda: https://conda.anaconda.org/bioconda/linux-64/fastp-1.3.6-h43da1c4_0.conda
   sha256: f82bb110034f139095659eec09771f20772f5f63aa3b28af4697b9ddca831117
   md5: 0cc081919b1a2f80ce6cb120fa7dc0f5
@@ -1034,21 +1035,22 @@ packages:
   purls: []
   size: 2930590
   timestamp: 1782721057478
-- conda: https://conda.anaconda.org/bioconda/linux-64/htslib-1.23.1-h633afcb_0.conda
-  sha256: d0977efb1885c9f00ca76ee13e7c0f9a8936bf271eec25ffa78606cd816a13c9
-  md5: 209caa9e4ff0b9ed02dd09c3161917e5
+- conda: https://conda.anaconda.org/bioconda/linux-64/htslib-1.24-ha79157c_0.conda
+  sha256: 97e0f0b8700f56b1ade3034f81070ede705fce3ef9a1b5f15e79e3eb9997ac17
+  md5: 232775112c6fea38e9e7c25d2a58d7d2
   depends:
+  - __glibc >=2.17,<3.0.a0
   - bzip2 >=1.0.8,<2.0a0
-  - libcurl >=8.19.0,<9.0a0
-  - libdeflate >=1.25,<1.26.0a0
+  - libcurl >=8.21.0,<9.0a0
+  - libdeflate >=1.25,<1.27.0a0
   - libgcc >=14
-  - liblzma >=5.8.2,<6.0a0
-  - libzlib >=1.3.1,<2.0a0
-  - openssl >=3.5.5,<4.0a0
+  - liblzma >=5.8.3,<6.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - openssl >=3.5.7,<4.0a0
   license: MIT
   license_family: MIT
-  size: 1195461
-  timestamp: 1773854995668
+  size: 1166222
+  timestamp: 1783611817902
 - conda: https://conda.anaconda.org/bioconda/linux-64/perl-alien-build-2.84-pl5321h7b50bb2_1.tar.bz2
   sha256: ef28ca71abf0b875953d1d68a1cf14a0d14de7df20b33d24d98d9aeaf0a8c47e
   md5: 1966b7077b4cacfa9e2a2cb65723e9c1
@@ -1094,17 +1096,18 @@ packages:
   purls: []
   size: 277975
   timestamp: 1735914218064
-- conda: https://conda.anaconda.org/bioconda/linux-64/samtools-1.23.1-ha83d96e_0.conda
-  sha256: 2cb721907a2df7c54580298d655ae7587dbed593bd5536fa8ef4a22c9ae2a496
-  md5: 89624fbd17c069abcbc8b19b96d497a0
+- conda: https://conda.anaconda.org/bioconda/linux-64/samtools-1.24-h9dcdb79_1.conda
+  sha256: 18fd604932d0fc197dcfdd54d67e7c54770a2d8eca819e03074556ed9cd3422e
+  md5: 9cbf5a1cbce4f7d997a4e3e2a27343f1
   depends:
-  - htslib >=1.23.1,<1.24.0a0
+  - __glibc >=2.17,<3.0.a0
+  - htslib >=1.24,<1.25.0a0
   - libgcc >=14
-  - libzlib >=1.3.1,<2.0a0
-  - ncurses >=6.5,<7.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - ncurses >=6.6,<7.0a0
   license: MIT
-  size: 489995
-  timestamp: 1773861794171
+  size: 504278
+  timestamp: 1784062341168
 - conda: https://conda.anaconda.org/bioconda/linux-64/sra-tools-3.4.1-2_linux_64.conda
   build_number: 2
   sha256: ce6cd07843cf4f04b55fbf4a61ca69592c7bf43948ec6ef67835007a5bcbb560
@@ -1120,21 +1123,22 @@ packages:
   purls: []
   size: 20309525
   timestamp: 1776565444830
-- conda: https://conda.anaconda.org/bioconda/linux-64/star-2.7.11b-h5ca1c30_8.conda
-  sha256: 292dd41d26a78afbe27690e8b7e027da75a14c63ec546e9254c7d0c963091322
-  md5: ae66e725b02adadf158cc2d43f22204b
+- conda: https://conda.anaconda.org/bioconda/linux-64/star-2.7.11b-h5814d7d_9.conda
+  sha256: 28612fcc488e12d303304f300ed13c205b56dd82b0b837fcb08ae7fe6ed7ba2e
+  md5: abf1f70dd1d8aa247440e73ee6525ce4
   depends:
+  - __glibc >=2.17,<3.0.a0
   - _openmp_mutex >=4.5
   - htslib >=1.21
-  - htslib >=1.22.1,<1.24.0a0
-  - libgcc >=13
+  - htslib >=1.24,<1.25.0a0
+  - libgcc >=14
   - libgomp
-  - libstdcxx >=13
-  - libzlib >=1.3.1,<2.0a0
+  - libstdcxx >=14
+  - libzlib >=1.3.2,<2.0a0
   license: GPL-3.0-or-later
   license_family: GPL3
-  size: 1352581
-  timestamp: 1763122539711
+  size: 1381948
+  timestamp: 1792957086172
 - conda: https://conda.anaconda.org/bioconda/linux-64/subread-2.1.1-h577a1d6_0.tar.bz2
   sha256: e1a558c1d213e670b37b45200522e98c56103616f05cef728d38f6e303e5cad9
   md5: 14a72547038fd8d4af4dc9da0114a78a
@@ -1361,7 +1365,7 @@ packages:
   - zstd >=1.5.7,<1.6.0a0
   license: BSD-3-Clause AND MIT AND EPL-2.0
   purls:
-  - pkg:pypi/backports-zstd?source=compressed-mapping
+  - pkg:pypi/backports-zstd?source=hash-mapping
   run_exports: {}
   size: 242845
   timestamp: 1781450812380
@@ -1535,28 +1539,28 @@ packages:
   run_exports: {}
   size: 304647
   timestamp: 1783424174920
-- conda: https://conda.anaconda.org/conda-forge/linux-64/cmake-4.4.0-hc85cc9f_0.conda
-  sha256: 673384f97c558a083e0944bf4d14627bd7ce29c09efd33965e4ab7b609d04402
-  md5: d76e52d46d803df5080a220ed0a9d730
+- conda: https://conda.anaconda.org/conda-forge/linux-64/cmake-4.5.1-hff7ac6b_0.conda
+  sha256: a13f1ba82268f960108168340053a9b54cb45107551a22453a94079ab62c9723
+  md5: d6924419b94202ebbadfb702fd9789b8
   depends:
+  - libstdcxx >=15
+  - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - bzip2 >=1.0.8,<2.0a0
-  - libcurl >=8.21.0,<9.0a0
-  - libexpat >=2.8.1,<3.0a0
-  - libgcc >=14
+  - libcurl >=8.23.0,<9.0a0
+  - rhash >=1.4.6,<2.0a0
   - liblzma >=5.8.3,<6.0a0
-  - libstdcxx >=14
   - libuv >=1.52.1,<2.0a0
+  - libexpat >=2.9.0,<3.0a0
   - libzlib >=1.3.2,<2.0a0
   - ncurses >=6.6,<7.0a0
-  - rhash >=1.4.6,<2.0a0
+  - bzip2 >=1.0.8,<2.0a0
   - zstd >=1.5.7,<1.6.0a0
   license: BSD-3-Clause
   license_family: BSD
   purls: []
   run_exports: {}
-  size: 23659585
-  timestamp: 1783659654439
+  size: 27334519
+  timestamp: 1795144570581
 - conda: https://conda.anaconda.org/conda-forge/linux-64/conda-gcc-specs-14.3.0-he8ccf15_19.conda
   sha256: 769357d82d19f59c23888d935d92b67739bdb2acaacaa7bbe7c4fe4ee5346287
   md5: fd57230e9a97b97bf20dd63aeae6fe61
@@ -1568,25 +1572,25 @@ packages:
   run_exports: {}
   size: 31751
   timestamp: 1778268677594
-- conda: https://conda.anaconda.org/conda-forge/linux-64/curl-8.21.0-hae6b9f4_2.conda
-  sha256: ae0b83efb7545ea40845253b76bbfeb12349bd32001728b8f58d726cd532d467
-  md5: d09779693563f4a1a0bdb0f715ba2bf0
+- conda: https://conda.anaconda.org/conda-forge/linux-64/curl-8.23.0-ha042cf0_0.conda
+  sha256: c34fd476d8ad5eede00a3742f33bf52400e01b35bc2777ab2306d6fc21121949
+  md5: ae85b19bbac7336f4efc4802c351effa
   depends:
   - __glibc >=2.17,<3.0.a0
   - krb5 >=1.22.2,<1.23.0a0
-  - libcurl 8.21.0 hae6b9f4_2
-  - libgcc >=14
-  - libpsl >=0.22.0,<0.23.0a0
+  - libcurl 8.23.0 ha042cf0_0
+  - libgcc >=15
+  - libpsl >=0.23.1,<0.24.0a0
   - libssh2 >=1.11.1,<2.0a0
   - libzlib >=1.3.2,<2.0a0
-  - openssl >=3.5.7,<4.0a0
+  - openssl >=3.5.9,<4.0a0
   - zstd >=1.5.7,<1.6.0a0
   license: curl
   license_family: MIT
   purls: []
   run_exports: {}
-  size: 194776
-  timestamp: 1782911792708
+  size: 197652
+  timestamp: 1791990906207
 - conda: https://conda.anaconda.org/conda-forge/linux-64/dav1d-1.2.1-hd590300_0.conda
   sha256: 22053a5842ca8ee1cf8e1a817138cdb5e647eb2c46979f84153f6ad7bde73020
   md5: 418c6ca5929a611cbd69204907a83995
@@ -2475,27 +2479,27 @@ packages:
     - libcups >=2.3.3,<2.4.0a0
   size: 4518030
   timestamp: 1770902209173
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libcurl-8.21.0-hae6b9f4_2.conda
-  sha256: ba8354084b34fce56d5697982fce4a384c148e972e15c0ab891187617fe7ec29
-  md5: f9c59d277a16ec8f272b2d5dd2ec3335
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libcurl-8.23.0-ha042cf0_0.conda
+  sha256: d2db14d80efb4f2e76e76561c633f1767f7543987f2bcb54a067a9d264d432ab
+  md5: 0ad16151226df493aed967f0efce0e80
   depends:
   - __glibc >=2.17,<3.0.a0
   - krb5 >=1.22.2,<1.23.0a0
-  - libgcc >=14
+  - libgcc >=15
   - libnghttp2 >=1.68.1,<2.0a0
-  - libpsl >=0.22.0,<0.23.0a0
+  - libpsl >=0.23.1,<0.24.0a0
   - libssh2 >=1.11.1,<2.0a0
   - libzlib >=1.3.2,<2.0a0
-  - openssl >=3.5.7,<4.0a0
+  - openssl >=3.5.9,<4.0a0
   - zstd >=1.5.7,<1.6.0a0
   license: curl
   license_family: MIT
   purls: []
   run_exports:
     weak:
-    - libcurl >=8.21.0,<9.0a0
-  size: 480327
-  timestamp: 1782911787190
+    - libcurl >=8.23.0,<9.0a0
+  size: 505683
+  timestamp: 1791990900844
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libde265-1.1.1-h171cf75_0.conda
   sha256: 61ea18b0fe5cc57f6a497123a561f3c8414349be6e7ceb3ce5ff060f54d6b830
   md5: 05dd7cae10a462986a357df1102d7ae0
@@ -2595,20 +2599,20 @@ packages:
     - libev >=4.33,<4.34.0a0
   size: 112766
   timestamp: 1702146165126
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.8.1-hecca717_1.conda
-  sha256: 16feffd9ddbbe5b718515d38ee376c685ba95491cd901244e24671d20b952a77
-  md5: b24d3c612f71e7aa74158d92106318b2
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.11.0-hd2095e1_0.conda
+  sha256: f81a13d80aa62aa6cba1ab54cce5262eea4f2a05979a0c35d0fe979f0ea94600
+  md5: 47c5c4a042f288a54654ebe79bafd1b3
   depends:
   - __glibc >=2.17,<3.0.a0
-  - libgcc >=14
+  - libgcc >=15
   constrains:
-  - expat 2.8.1.*
+  - expat 2.11.0.*
   license: MIT
   license_family: MIT
   purls: []
   run_exports: {}
-  size: 77856
-  timestamp: 1781203599810
+  size: 83976
+  timestamp: 1795647413550
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libffi-3.5.2-h3435931_0.conda
   sha256: 31f19b6a88ce40ebc0d5a992c131f57d919f73c0b92cd1617a5bec83f6e961e6
   md5: a360c33a5abe61c07959e449fa1453eb
@@ -3228,22 +3232,22 @@ packages:
     - libpng >=1.6.58,<1.7.0a0
   size: 317729
   timestamp: 1776315175087
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libpsl-0.22.0-hd9031aa_0.conda
-  sha256: cd11890a2c1f14d0342bfcbd81f97152d61dc71c27c7085efc13705a8f64f7c9
-  md5: e2834a423b3967e7b3b1e901c4a5f42f
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libpsl-0.23.1-hd9e3e90_1.conda
+  sha256: 09e8effdc89bc5d021349318d32b85594f5b8d8e3ab8f90a85b81f8fe695a566
+  md5: 77be60417aa572afcb48cbe0f967401d
   depends:
+  - libstdcxx >=15
+  - libgcc >=15
   - __glibc >=2.17,<3.0.a0
   - icu >=78.3,<79.0a0
-  - libgcc >=14
-  - libstdcxx >=14
   license: MIT
   license_family: MIT
   purls: []
   run_exports:
     weak:
-    - libpsl >=0.22.0,<0.23.0a0
-  size: 83067
-  timestamp: 1782394772411
+    - libpsl >=0.23.1,<0.24.0a0
+  size: 72519
+  timestamp: 1786970753847
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libraw-0.22.1-h074291d_0.conda
   sha256: 2d2eb9147efeec20bcc89313fa55d052829b7d23def0e8eed039d374ecaf785e
   md5: bbb55eb739ed4188e24904cafa939567
@@ -5667,7 +5671,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/rpds-py?source=compressed-mapping
+  - pkg:pypi/rpds-py?source=hash-mapping
   run_exports: {}
   size: 299711
   timestamp: 1782831281126
@@ -6264,7 +6268,7 @@ packages:
   license: Apache-2.0
   license_family: Apache
   purls:
-  - pkg:pypi/yarl?source=compressed-mapping
+  - pkg:pypi/yarl?source=hash-mapping
   run_exports: {}
   size: 155105
   timestamp: 1779246217985
@@ -6354,7 +6358,7 @@ packages:
   license: PSF-2.0
   license_family: PSF
   purls:
-  - pkg:pypi/aiohappyeyeballs?source=compressed-mapping
+  - pkg:pypi/aiohappyeyeballs?source=hash-mapping
   run_exports: {}
   size: 24690
   timestamp: 1782986823268
@@ -6388,7 +6392,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/anyio?source=compressed-mapping
+  - pkg:pypi/anyio?source=hash-mapping
   run_exports: {}
   size: 161308
   timestamp: 1782357087265
@@ -6504,7 +6508,7 @@ packages:
   - tinycss2 >=1.1.0,<1.5
   license: Apache-2.0 AND MIT
   purls:
-  - pkg:pypi/bleach?source=compressed-mapping
+  - pkg:pypi/bleach?source=hash-mapping
   run_exports: {}
   size: 142246
   timestamp: 1780675823953
@@ -6537,8 +6541,7 @@ packages:
   - cached_property >=1.5.2,<1.5.3.0a0
   license: BSD-3-Clause
   license_family: BSD
-  purls:
-  - pkg:pypi/cached-property?source=compressed-mapping
+  purls: []
   run_exports: {}
   size: 6836
   timestamp: 1783242914545
@@ -6550,7 +6553,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/cached-property?source=compressed-mapping
+  - pkg:pypi/cached-property?source=hash-mapping
   run_exports: {}
   size: 14752
   timestamp: 1783242913845
@@ -6561,7 +6564,7 @@ packages:
   - python >=3.10
   license: ISC
   purls:
-  - pkg:pypi/certifi?source=compressed-mapping
+  - pkg:pypi/certifi?source=hash-mapping
   run_exports: {}
   size: 133877
   timestamp: 1781719949728
@@ -6573,7 +6576,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/charset-normalizer?source=compressed-mapping
+  - pkg:pypi/charset-normalizer?source=hash-mapping
   run_exports: {}
   size: 61418
   timestamp: 1783505332569
@@ -6610,7 +6613,7 @@ packages:
   license: BSD-2-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/decorator?source=compressed-mapping
+  - pkg:pypi/decorator?source=hash-mapping
   run_exports: {}
   size: 16102
   timestamp: 1779115228886
@@ -6761,7 +6764,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/hpack?source=compressed-mapping
+  - pkg:pypi/hpack?source=hash-mapping
   run_exports: {}
   size: 32884
   timestamp: 1782283986153
@@ -6820,7 +6823,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/idna?source=compressed-mapping
+  - pkg:pypi/idna?source=hash-mapping
   run_exports: {}
   size: 163869
   timestamp: 1781620148226
@@ -6834,7 +6837,7 @@ packages:
   license: Apache-2.0
   license_family: APACHE
   purls:
-  - pkg:pypi/importlib-metadata?source=compressed-mapping
+  - pkg:pypi/importlib-metadata?source=hash-mapping
   run_exports: {}
   size: 34766
   timestamp: 1779714582554
@@ -6862,7 +6865,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/ipykernel?source=compressed-mapping
+  - pkg:pypi/ipykernel?source=hash-mapping
   run_exports: {}
   size: 138635
   timestamp: 1781101665847
@@ -6887,7 +6890,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/ipython?source=compressed-mapping
+  - pkg:pypi/ipython?source=hash-mapping
   run_exports: {}
   size: 658801
   timestamp: 1782482716877
@@ -6926,7 +6929,7 @@ packages:
   - python
   license: Apache-2.0 AND MIT
   purls:
-  - pkg:pypi/jedi?source=compressed-mapping
+  - pkg:pypi/jedi?source=hash-mapping
   run_exports: {}
   size: 2715215
   timestamp: 1782251948616
@@ -6952,7 +6955,7 @@ packages:
   license: Apache-2.0
   license_family: APACHE
   purls:
-  - pkg:pypi/json5?source=compressed-mapping
+  - pkg:pypi/json5?source=hash-mapping
   run_exports: {}
   size: 39373
   timestamp: 1781926894833
@@ -7178,7 +7181,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/jupyterlab?source=compressed-mapping
+  - pkg:pypi/jupyterlab?source=hash-mapping
   run_exports: {}
   size: 13793940
   timestamp: 1782739437310
@@ -7285,7 +7288,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/mistune?source=compressed-mapping
+  - pkg:pypi/mistune?source=hash-mapping
   run_exports: {}
   size: 90547
   timestamp: 1783600905451
@@ -7301,7 +7304,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/nbclient?source=compressed-mapping
+  - pkg:pypi/nbclient?source=hash-mapping
   run_exports: {}
   size: 29138
   timestamp: 1780661039538
@@ -7682,7 +7685,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/platformdirs?source=compressed-mapping
+  - pkg:pypi/platformdirs?source=hash-mapping
   run_exports: {}
   size: 26308
   timestamp: 1779972894916
@@ -7745,7 +7748,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/pycparser?source=compressed-mapping
+  - pkg:pypi/pycparser?source=hash-mapping
   run_exports: {}
   size: 55886
   timestamp: 1779293633166
@@ -7833,7 +7836,7 @@ packages:
   license: Apache-2.0
   license_family: APACHE
   purls:
-  - pkg:pypi/tzdata?source=compressed-mapping
+  - pkg:pypi/tzdata?source=hash-mapping
   run_exports: {}
   size: 146862
   timestamp: 1783704822814
@@ -9270,7 +9273,7 @@ packages:
   license: Apache-2.0
   license_family: APACHE
   purls:
-  - pkg:pypi/requests?source=compressed-mapping
+  - pkg:pypi/requests?source=hash-mapping
   run_exports: {}
   size: 68709
   timestamp: 1778851103479
@@ -9374,7 +9377,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/soupsieve?source=compressed-mapping
+  - pkg:pypi/soupsieve?source=hash-mapping
   run_exports: {}
   size: 38802
   timestamp: 1779635534390
@@ -9459,7 +9462,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/traitlets?source=compressed-mapping
+  - pkg:pypi/traitlets?source=hash-mapping
   run_exports: {}
   size: 115158
   timestamp: 1780507822178
@@ -9483,7 +9486,7 @@ packages:
   license: PSF-2.0
   license_family: PSF
   purls:
-  - pkg:pypi/typing-extensions?source=compressed-mapping
+  - pkg:pypi/typing-extensions?source=hash-mapping
   run_exports: {}
   size: 52631
   timestamp: 1783002732887
@@ -9557,7 +9560,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/wcwidth?source=compressed-mapping
+  - pkg:pypi/wcwidth?source=hash-mapping
   run_exports: {}
   size: 132415
   timestamp: 1782771807703
@@ -9606,7 +9609,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/zipp?source=compressed-mapping
+  - pkg:pypi/zipp?source=hash-mapping
   run_exports: {}
   size: 24190
   timestamp: 1779159948016
@@ -9642,6 +9645,16 @@ packages:
   requires_dist:
   - typing-extensions>=4.14.1
   requires_python: '>=3.9'
+- pypi: https://files.pythonhosted.org/packages/0b/36/b6071368b4392e4609b8208e6026042e592ade72c37a68c9b3b196e95e2f/harmonypy-2.1.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+  name: harmonypy
+  version: 2.1.0
+  sha256: dff6e0e379abd5fe829ec1fbe5110066e22eb5651c426d0a6b0504de19fb5643
+  requires_dist:
+  - numpy
+  - pandas ; extra == 'test'
+  - pytest>=8.4.2 ; extra == 'test'
+  - scipy ; extra == 'test'
+  requires_python: '>=3.9'
 - pypi: https://files.pythonhosted.org/packages/0b/9c/ea437a043c3c78179199ad783ef71e3ad421baee4c49630cba3d74ff2c26/numba_cuda-0.28.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
   name: numba-cuda
   version: 0.28.2
@@ -9660,13 +9673,6 @@ packages:
   - cuda-toolkit[cccl,cudart,nvrtc,nvvm]==13.* ; extra == 'cu13'
   - nvidia-nvjitlink>=13.0.0,<14.0.0 ; extra == 'cu13'
   requires_python: '>=3.9'
-- pypi: https://files.pythonhosted.org/packages/0b/d7/1959b9648791274998a9c3526f6d0ec8fd2233e4d4acce81bbae76b44b2a/python_dotenv-1.2.2-py3-none-any.whl
-  name: python-dotenv
-  version: 1.2.2
-  sha256: 1d8214789a24de455a8b8bd8ae6fe3c6b69a5e3d64aa8a8e5d68e694bbcb285a
-  requires_dist:
-  - click>=5.0 ; extra == 'cli'
-  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/0c/d5/c5db1ea3394c6e1732fb3286b3bd878b59507a8f77d32a2cebda7d7b7cd4/donfig-0.8.1.post1-py3-none-any.whl
   name: donfig
   version: 0.8.1.post1
@@ -9680,16 +9686,6 @@ packages:
   - pytest ; extra == 'test'
   - cloudpickle ; extra == 'test'
   requires_python: '>=3.8'
-- pypi: https://files.pythonhosted.org/packages/0d/9c/15595ef2944c7f6c6740dc2501409972082ef1d512f9a9f9b24e091207a2/harmonypy-2.0.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
-  name: harmonypy
-  version: 2.0.0
-  sha256: 05f79d49dc7e0332ed6a0b0303f726a4e870defe971e2687c40a8de1ce53098b
-  requires_dist:
-  - numpy
-  - pandas ; extra == 'test'
-  - pytest>=8.4.2 ; extra == 'test'
-  - scipy ; extra == 'test'
-  requires_python: '>=3.9'
 - pypi: https://files.pythonhosted.org/packages/0e/54/737755c0a91558364b9200702c3c9c15d70ed63f9b98a2c32f1c2aa1f3ba/llvmlite-0.46.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
   name: llvmlite
   version: 0.46.0
@@ -9737,380 +9733,6 @@ packages:
   - railroad-diagrams ; extra == 'diagrams'
   - jinja2 ; extra == 'diagrams'
   requires_python: '>=3.9'
-- pypi: https://files.pythonhosted.org/packages/12/ff/94bc1aea7cba8bd6559469732408d6699c71077a495068141fcf9eb1f0dc/pydeseq2-0.5.4-py3-none-any.whl
-  name: pydeseq2
-  version: 0.5.4
-  sha256: 690458824f1c4df0d13dbf7e5bdc1298f6dfb444b04a6e2aef9e7d3f21ba30dd
-  requires_dist:
-  - anndata>=0.11.0
-  - formulaic-contrasts>=0.2.0
-  - formulaic>=1.0.2
-  - matplotlib>=3.9.0
-  - numpy>=2.0.0
-  - pandas>=2.2.0
-  - scikit-learn>=1.4.0
-  - scipy>=1.12.0
-  - coverage ; extra == 'dev'
-  - mypy==1.18.2 ; extra == 'dev'
-  - numpydoc ; extra == 'dev'
-  - pandas-stubs ; extra == 'dev'
-  - pre-commit>=2.16.0 ; extra == 'dev'
-  - pytest>=8.4.0 ; extra == 'dev'
-  - ruff==0.14.0 ; extra == 'dev'
-  - scipy-stubs ; extra == 'dev'
-  - docutils ; extra == 'doc'
-  - gitpython>=3.1.42 ; extra == 'doc'
-  - ipython ; extra == 'doc'
-  - jupyter ; extra == 'doc'
-  - myst-parser ; extra == 'doc'
-  - sphinx-autobuild ; extra == 'doc'
-  - sphinx-autodoc-typehints ; extra == 'doc'
-  - sphinx-click ; extra == 'doc'
-  - sphinx-gallery ; extra == 'doc'
-  - sphinx-rtd-theme ; extra == 'doc'
-  - sphinx>=8.0.0 ; extra == 'doc'
-  - sphinxcontrib-bibtex ; extra == 'doc'
-  - sphinxcontrib-googleanalytics>=0.5 ; extra == 'doc'
-  - texttable ; extra == 'doc'
-  requires_python: '>=3.11'
-- pypi: https://files.pythonhosted.org/packages/14/57/cadae518579a25ce6f68e71a9570c7063fc23b26d7e8c51f57f777713b85/scvi_tools-1.5.0.post1-py3-none-any.whl
-  name: scvi-tools
-  version: 1.5.0.post1
-  sha256: d868c86332f819b8d79846ea0e36ec6eef26c3fafeb03ce7a239f1ddefb1c976
-  requires_dist:
-  - anndata
-  - docrep>=0.3.2
-  - lightning>=2.0
-  - ml-collections
-  - mudata
-  - numba>=0.60.0
-  - numpy
-  - pandas
-  - pyro-ppl
-  - rich
-  - scanpy[skmisc]>=1.10
-  - scikit-learn
-  - scipy
-  - sparse>=0.14.0
-  - tensorboard
-  - torch
-  - torchmetrics
-  - tqdm
-  - xarray
-  - annbatch[zarrs]>=0.2.0 ; extra == 'all'
-  - biomart ; extra == 'all'
-  - biopython>=1.81 ; extra == 'all'
-  - boto3 ; extra == 'all'
-  - captum ; extra == 'all'
-  - cell2location ; extra == 'all'
-  - cellxgene-census ; extra == 'all'
-  - coverage ; extra == 'all'
-  - dask[array] ; extra == 'all'
-  - decoupler ; extra == 'all'
-  - docutils>=0.8,!=0.18.*,!=0.19.* ; extra == 'all'
-  - dvc[s3] ; extra == 'all'
-  - fcswrite ; extra == 'all'
-  - gdown ; extra == 'all'
-  - genomepy ; extra == 'all'
-  - geomloss ; extra == 'all'
-  - gputil ; extra == 'all'
-  - huggingface-hub ; extra == 'all'
-  - hyperopt>=0.2 ; extra == 'all'
-  - igraph ; extra == 'all'
-  - ipython ; extra == 'all'
-  - jupyter ; extra == 'all'
-  - lamindb>=1.12.1 ; extra == 'all'
-  - leidenalg ; extra == 'all'
-  - matplotlib ; extra == 'all'
-  - mlflow ; extra == 'all'
-  - muon ; extra == 'all'
-  - myst-nb ; extra == 'all'
-  - myst-parser ; extra == 'all'
-  - nvidia-ml-py ; extra == 'all'
-  - plotnine ; extra == 'all'
-  - pooch ; extra == 'all'
-  - pre-commit ; extra == 'all'
-  - psutil ; extra == 'all'
-  - pynndescent ; extra == 'all'
-  - pytest ; extra == 'all'
-  - pytest-pretty ; extra == 'all'
-  - ray[tune] ; extra == 'all'
-  - readfcs ; extra == 'all'
-  - scib-metrics ; extra == 'all'
-  - scrublet ; extra == 'all'
-  - seaborn ; extra == 'all'
-  - setuptools>=77.0.3,<82 ; extra == 'all'
-  - shap ; extra == 'all'
-  - sphinx-autodoc-typehints ; extra == 'all'
-  - sphinx-book-theme>=1.0.1 ; extra == 'all'
-  - sphinx-copybutton ; extra == 'all'
-  - sphinx-design ; extra == 'all'
-  - sphinx-hoverxref ; extra == 'all'
-  - sphinx<9 ; extra == 'all'
-  - sphinxcontrib-bibtex ; extra == 'all'
-  - sphinxext-opengraph ; extra == 'all'
-  - squidpy>=1.6.0 ; extra == 'all'
-  - tiledbsoma ; extra == 'all'
-  - tiledbsoma-ml ; extra == 'all'
-  - torch-geometric ; extra == 'all'
-  - torchdata ; extra == 'all'
-  - umap-learn>=0.5.0 ; extra == 'all'
-  - zarr ; extra == 'all'
-  - hyperopt>=0.2 ; extra == 'autotune'
-  - muon ; extra == 'autotune'
-  - ray[tune] ; extra == 'autotune'
-  - scib-metrics ; extra == 'autotune'
-  - setuptools>=77.0.3,<82 ; extra == 'autotune'
-  - cupy-cuda12x ; extra == 'cuda'
-  - torchaudio ; extra == 'cuda'
-  - torchvision ; extra == 'cuda'
-  - cupy-cuda13x ; extra == 'cuda13'
-  - torchaudio ; extra == 'cuda13'
-  - torchvision ; extra == 'cuda13'
-  - annbatch[zarrs]>=0.2.0 ; extra == 'dataloaders'
-  - cellxgene-census ; extra == 'dataloaders'
-  - lamindb>=1.12.1 ; extra == 'dataloaders'
-  - tiledbsoma ; extra == 'dataloaders'
-  - tiledbsoma-ml ; extra == 'dataloaders'
-  - torchdata ; extra == 'dataloaders'
-  - biopython>=1.81 ; extra == 'dev'
-  - boto3 ; extra == 'dev'
-  - captum ; extra == 'dev'
-  - coverage ; extra == 'dev'
-  - dask[array] ; extra == 'dev'
-  - decoupler ; extra == 'dev'
-  - dvc[s3] ; extra == 'dev'
-  - fcswrite ; extra == 'dev'
-  - gdown ; extra == 'dev'
-  - genomepy ; extra == 'dev'
-  - geomloss ; extra == 'dev'
-  - gputil ; extra == 'dev'
-  - huggingface-hub ; extra == 'dev'
-  - hyperopt>=0.2 ; extra == 'dev'
-  - igraph ; extra == 'dev'
-  - jupyter ; extra == 'dev'
-  - leidenalg ; extra == 'dev'
-  - mlflow ; extra == 'dev'
-  - muon ; extra == 'dev'
-  - nvidia-ml-py ; extra == 'dev'
-  - pooch ; extra == 'dev'
-  - pre-commit ; extra == 'dev'
-  - psutil ; extra == 'dev'
-  - pynndescent ; extra == 'dev'
-  - pytest ; extra == 'dev'
-  - pytest-pretty ; extra == 'dev'
-  - ray[tune] ; extra == 'dev'
-  - readfcs ; extra == 'dev'
-  - scib-metrics ; extra == 'dev'
-  - setuptools>=77.0.3,<82 ; extra == 'dev'
-  - shap ; extra == 'dev'
-  - torch-geometric ; extra == 'dev'
-  - zarr ; extra == 'dev'
-  - geomloss ; extra == 'diagvi'
-  - torch-geometric ; extra == 'diagvi'
-  - docutils>=0.8,!=0.18.*,!=0.19.* ; extra == 'docs'
-  - ipython ; extra == 'docs'
-  - myst-nb ; extra == 'docs'
-  - myst-parser ; extra == 'docs'
-  - sphinx-autodoc-typehints ; extra == 'docs'
-  - sphinx-book-theme>=1.0.1 ; extra == 'docs'
-  - sphinx-copybutton ; extra == 'docs'
-  - sphinx-design ; extra == 'docs'
-  - sphinx-hoverxref ; extra == 'docs'
-  - sphinx<9 ; extra == 'docs'
-  - sphinxcontrib-bibtex ; extra == 'docs'
-  - sphinxext-opengraph ; extra == 'docs'
-  - boto3 ; extra == 'docsbuild'
-  - docutils>=0.8,!=0.18.*,!=0.19.* ; extra == 'docsbuild'
-  - dvc[s3] ; extra == 'docsbuild'
-  - geomloss ; extra == 'docsbuild'
-  - huggingface-hub ; extra == 'docsbuild'
-  - hyperopt>=0.2 ; extra == 'docsbuild'
-  - ipython ; extra == 'docsbuild'
-  - mlx ; extra == 'docsbuild'
-  - muon ; extra == 'docsbuild'
-  - myst-nb ; extra == 'docsbuild'
-  - myst-parser ; extra == 'docsbuild'
-  - ray[tune] ; extra == 'docsbuild'
-  - scib-metrics ; extra == 'docsbuild'
-  - setuptools>=77.0.3,<82 ; extra == 'docsbuild'
-  - sphinx-autodoc-typehints ; extra == 'docsbuild'
-  - sphinx-book-theme>=1.0.1 ; extra == 'docsbuild'
-  - sphinx-copybutton ; extra == 'docsbuild'
-  - sphinx-design ; extra == 'docsbuild'
-  - sphinx-hoverxref ; extra == 'docsbuild'
-  - sphinx<9 ; extra == 'docsbuild'
-  - sphinxcontrib-bibtex ; extra == 'docsbuild'
-  - sphinxext-opengraph ; extra == 'docsbuild'
-  - torch-geometric ; extra == 'docsbuild'
-  - jupyter ; extra == 'editing'
-  - pre-commit ; extra == 'editing'
-  - fcswrite ; extra == 'file-sharing'
-  - gdown ; extra == 'file-sharing'
-  - pooch ; extra == 'file-sharing'
-  - readfcs ; extra == 'file-sharing'
-  - boto3 ; extra == 'hub'
-  - dvc[s3] ; extra == 'hub'
-  - huggingface-hub ; extra == 'hub'
-  - captum ; extra == 'interpretability'
-  - decoupler ; extra == 'interpretability'
-  - shap ; extra == 'interpretability'
-  - mlx-metal ; extra == 'metal'
-  - torchaudio ; extra == 'metal'
-  - torchvision ; extra == 'metal'
-  - gputil ; extra == 'mlflow'
-  - mlflow ; extra == 'mlflow'
-  - nvidia-ml-py ; extra == 'mlflow'
-  - psutil ; extra == 'mlflow'
-  - biopython>=1.81 ; extra == 'optional'
-  - boto3 ; extra == 'optional'
-  - captum ; extra == 'optional'
-  - dask[array] ; extra == 'optional'
-  - decoupler ; extra == 'optional'
-  - dvc[s3] ; extra == 'optional'
-  - fcswrite ; extra == 'optional'
-  - gdown ; extra == 'optional'
-  - genomepy ; extra == 'optional'
-  - geomloss ; extra == 'optional'
-  - gputil ; extra == 'optional'
-  - huggingface-hub ; extra == 'optional'
-  - hyperopt>=0.2 ; extra == 'optional'
-  - igraph ; extra == 'optional'
-  - leidenalg ; extra == 'optional'
-  - mlflow ; extra == 'optional'
-  - muon ; extra == 'optional'
-  - nvidia-ml-py ; extra == 'optional'
-  - pooch ; extra == 'optional'
-  - psutil ; extra == 'optional'
-  - pynndescent ; extra == 'optional'
-  - ray[tune] ; extra == 'optional'
-  - readfcs ; extra == 'optional'
-  - scib-metrics ; extra == 'optional'
-  - setuptools>=77.0.3,<82 ; extra == 'optional'
-  - shap ; extra == 'optional'
-  - torch-geometric ; extra == 'optional'
-  - zarr ; extra == 'optional'
-  - dask[array] ; extra == 'parallel'
-  - zarr ; extra == 'parallel'
-  - cupy ; extra == 'rapids'
-  - rapids-singlecell[rapids] ; extra == 'rapids'
-  - cugraph-cu12>=24 ; extra == 'rapids-cuda12'
-  - cuml-cu12>=24 ; extra == 'rapids-cuda12'
-  - cupy-cuda12x ; extra == 'rapids-cuda12'
-  - rapids-singlecell-cu12[rapids] ; extra == 'rapids-cuda12'
-  - cugraph-cu13>=24 ; extra == 'rapids-cuda13'
-  - cuml-cu13>=24 ; extra == 'rapids-cuda13'
-  - cupy-cuda13x ; extra == 'rapids-cuda13'
-  - rapids-singlecell-cu13[rapids] ; extra == 'rapids-cuda13'
-  - biopython>=1.81 ; extra == 'regseq'
-  - genomepy ; extra == 'regseq'
-  - biopython>=1.81 ; extra == 'test'
-  - boto3 ; extra == 'test'
-  - captum ; extra == 'test'
-  - coverage ; extra == 'test'
-  - dask[array] ; extra == 'test'
-  - decoupler ; extra == 'test'
-  - dvc[s3] ; extra == 'test'
-  - fcswrite ; extra == 'test'
-  - gdown ; extra == 'test'
-  - genomepy ; extra == 'test'
-  - geomloss ; extra == 'test'
-  - gputil ; extra == 'test'
-  - huggingface-hub ; extra == 'test'
-  - hyperopt>=0.2 ; extra == 'test'
-  - igraph ; extra == 'test'
-  - leidenalg ; extra == 'test'
-  - mlflow ; extra == 'test'
-  - muon ; extra == 'test'
-  - nvidia-ml-py ; extra == 'test'
-  - pooch ; extra == 'test'
-  - psutil ; extra == 'test'
-  - pynndescent ; extra == 'test'
-  - pytest ; extra == 'test'
-  - pytest-pretty ; extra == 'test'
-  - ray[tune] ; extra == 'test'
-  - readfcs ; extra == 'test'
-  - scib-metrics ; extra == 'test'
-  - setuptools>=77.0.3,<82 ; extra == 'test'
-  - shap ; extra == 'test'
-  - torch-geometric ; extra == 'test'
-  - zarr ; extra == 'test'
-  - biopython>=1.81 ; extra == 'tests'
-  - boto3 ; extra == 'tests'
-  - captum ; extra == 'tests'
-  - coverage ; extra == 'tests'
-  - dask[array] ; extra == 'tests'
-  - decoupler ; extra == 'tests'
-  - dvc[s3] ; extra == 'tests'
-  - fcswrite ; extra == 'tests'
-  - gdown ; extra == 'tests'
-  - genomepy ; extra == 'tests'
-  - geomloss ; extra == 'tests'
-  - gputil ; extra == 'tests'
-  - huggingface-hub ; extra == 'tests'
-  - hyperopt>=0.2 ; extra == 'tests'
-  - igraph ; extra == 'tests'
-  - leidenalg ; extra == 'tests'
-  - mlflow ; extra == 'tests'
-  - muon ; extra == 'tests'
-  - nvidia-ml-py ; extra == 'tests'
-  - pooch ; extra == 'tests'
-  - psutil ; extra == 'tests'
-  - pynndescent ; extra == 'tests'
-  - pytest ; extra == 'tests'
-  - pytest-pretty ; extra == 'tests'
-  - ray[tune] ; extra == 'tests'
-  - readfcs ; extra == 'tests'
-  - scib-metrics ; extra == 'tests'
-  - setuptools>=77.0.3,<82 ; extra == 'tests'
-  - shap ; extra == 'tests'
-  - torch-geometric ; extra == 'tests'
-  - zarr ; extra == 'tests'
-  - torch-xla[tpu] ; extra == 'tpu'
-  - annbatch[zarrs]>=0.2.0 ; extra == 'tutorials'
-  - biomart ; extra == 'tutorials'
-  - biopython>=1.81 ; extra == 'tutorials'
-  - boto3 ; extra == 'tutorials'
-  - captum ; extra == 'tutorials'
-  - cell2location ; extra == 'tutorials'
-  - cellxgene-census ; extra == 'tutorials'
-  - dask[array] ; extra == 'tutorials'
-  - decoupler ; extra == 'tutorials'
-  - dvc[s3] ; extra == 'tutorials'
-  - fcswrite ; extra == 'tutorials'
-  - gdown ; extra == 'tutorials'
-  - genomepy ; extra == 'tutorials'
-  - geomloss ; extra == 'tutorials'
-  - gputil ; extra == 'tutorials'
-  - huggingface-hub ; extra == 'tutorials'
-  - hyperopt>=0.2 ; extra == 'tutorials'
-  - igraph ; extra == 'tutorials'
-  - jupyter ; extra == 'tutorials'
-  - lamindb>=1.12.1 ; extra == 'tutorials'
-  - leidenalg ; extra == 'tutorials'
-  - matplotlib ; extra == 'tutorials'
-  - mlflow ; extra == 'tutorials'
-  - muon ; extra == 'tutorials'
-  - nvidia-ml-py ; extra == 'tutorials'
-  - plotnine ; extra == 'tutorials'
-  - pooch ; extra == 'tutorials'
-  - psutil ; extra == 'tutorials'
-  - pynndescent ; extra == 'tutorials'
-  - ray[tune] ; extra == 'tutorials'
-  - readfcs ; extra == 'tutorials'
-  - scib-metrics ; extra == 'tutorials'
-  - scrublet ; extra == 'tutorials'
-  - seaborn ; extra == 'tutorials'
-  - setuptools>=77.0.3,<82 ; extra == 'tutorials'
-  - shap ; extra == 'tutorials'
-  - squidpy>=1.6.0 ; extra == 'tutorials'
-  - tiledbsoma ; extra == 'tutorials'
-  - tiledbsoma-ml ; extra == 'tutorials'
-  - torch-geometric ; extra == 'tutorials'
-  - torchdata ; extra == 'tutorials'
-  - umap-learn>=0.5.0 ; extra == 'tutorials'
-  - zarr ; extra == 'tutorials'
-  requires_python: '>=3.12'
 - pypi: https://files.pythonhosted.org/packages/15/07/284f757f63f8a8d69ed4472bfd85122bd086e637bf4ed09de572d575a693/pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
   name: pandas
   version: 2.3.3
@@ -10242,30 +9864,6 @@ packages:
   - tensorflow>=2.1 ; extra == 'parametric-umap'
   - tbb>=2019.0 ; extra == 'tbb'
   - pytest ; extra == 'test'
-  requires_python: '>=3.9'
-- pypi: https://files.pythonhosted.org/packages/1b/d7/9f8c46f619b9e38a60fb453d67c1d522f3be5cb8ab8476e100eb50750443/gseapy-1.3.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
-  name: gseapy
-  version: 1.3.0
-  sha256: 7500991530d90558f4c60c293a905f3804b398e6b65909190026e12fbfe30f8e
-  requires_dist:
-  - numpy>=1.13.0
-  - scipy
-  - pandas
-  - matplotlib>=2.2
-  - requests
-  - ruff ; extra == 'dev'
-  - pytest ; extra == 'dev'
-  - pytest-cov ; extra == 'dev'
-  - lxml ; extra == 'dev'
-  - twine>=6.1.0 ; extra == 'dev'
-  - ruff ; extra == 'test'
-  - pytest ; extra == 'test'
-  - pytest-cov ; extra == 'test'
-  - pyyaml ; extra == 'test'
-  - lxml ; extra == 'test'
-  - sphinx ; extra == 'docs'
-  - numpydoc ; extra == 'docs'
-  - sphinx-rtd-theme ; extra == 'docs'
   requires_python: '>=3.9'
 - pypi: https://files.pythonhosted.org/packages/1c/0a/72dbe8b0ee40b9ed88fda1aa4405d10cc2be66736ec567c06855ece32b0c/anndata-0.13.1-py3-none-any.whl
   name: anndata
@@ -10493,6 +10091,23 @@ packages:
   - jsonargparse[signatures]>=4.38.0 ; extra == 'cli'
   - tomlkit ; extra == 'cli'
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/26/4e/6ea4f4888657aac019f0660b81923e7feaca83936bb3568d228d21d76d17/pyranges-0.1.7-py3-none-any.whl
+  name: pyranges
+  version: 0.1.7
+  sha256: 0421a1ac596e5315cbc9e5ab8573f3408e5f65c89edb2b864bebe4afcde489e4
+  requires_dist:
+  - pandas
+  - ncls>=0.0.71
+  - tabulate
+  - sorted-nearest>=0.0.42
+  - natsort
+  - pyrle>=0.0.46 ; extra == 'coverage'
+  - black==24.4.2 ; extra == 'dev'
+  - bumpver ; extra == 'dev'
+  - isort==5.13.2 ; extra == 'dev'
+  - pip-tools ; extra == 'dev'
+  - pytest==7.4.3 ; extra == 'dev'
+  - mypy==1.8.0 ; extra == 'dev'
 - pypi: https://files.pythonhosted.org/packages/27/02/0862c9eccb84cb88dbabe6e4de159e8dc53c9a9d900b6929d7b24fe24931/pyfaidx-0.8.2-py3-none-any.whl
   name: pyfaidx
   version: 0.8.2
@@ -10501,25 +10116,6 @@ packages:
   - importlib-metadata ; python_full_version < '3.8'
   - packaging
   requires_python: '>=3.7'
-- pypi: https://files.pythonhosted.org/packages/29/65/2d75de27c4daa2f07e02ffae0dd58a6cb2df153f6a932946df62fcb1f08f/anndata2ri-2.0-py3-none-any.whl
-  name: anndata2ri
-  version: '2.0'
-  sha256: 66c24b0a2a5df42ca101e8f02a145d75d35b06b0c2ff6898780159626f76498a
-  requires_dist:
-  - anndata
-  - rpy2>=3.5.2
-  - tzlocal
-  - pre-commit ; extra == 'dev'
-  - scipy-stubs ; extra == 'dev'
-  - ipython ; extra == 'doc'
-  - lxml ; extra == 'doc'
-  - scanpydoc[theme,typehints] ; extra == 'doc'
-  - sphinx ; extra == 'doc'
-  - pygments ; extra == 'test'
-  - pytest ; extra == 'test'
-  - pytest-faulthandler ; extra == 'test'
-  - scanpy ; extra == 'test'
-  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/2a/2d/d4bf65e47cea8ff2c794a600c4fd1273a7902f268757c531e0ee9f18aa58/pooch-1.9.0-py3-none-any.whl
   name: pooch
   version: 1.9.0
@@ -10591,11 +10187,16 @@ packages:
   version: 3.6.0
   sha256: 43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb
   requires_python: '>=3.9'
-- pypi: https://files.pythonhosted.org/packages/34/f1/4a07318711eeb3a27c62c916751ca45f18df6b0891d18aba68ffd9c18a76/polars_runtime_32-1.43.1-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
-  name: polars-runtime-32
-  version: 1.43.1
-  sha256: 4f323e5c4aa0f068c2c911bd01f1ecdc25c1f3a501879b29550a41ab95490965
-  requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/33/ef/6d27fc118f58cb24886da413545a7efb0853d405fddbfd8b2d9ac09fbed4/jupyterlab_widgets-3.0.17-py3-none-any.whl
+  name: jupyterlab-widgets
+  version: 3.0.17
+  sha256: 40ac1e9955acf116c4d995d9bfa082d86ad9ec6d91c4f134827cf5e0a5eb75e0
+  requires_python: '>=3.7'
+- pypi: https://files.pythonhosted.org/packages/34/95/40e17e20046b7bc820d29d09ae84ec157ec8dd6e6f6cd722626292c31b2e/widgetsnbextension-4.0.16-py3-none-any.whl
+  name: widgetsnbextension
+  version: 4.0.16
+  sha256: a31a8774885b96fe825462f5d6496166f0c7cae111195b6465c801d230eb5a4e
+  requires_python: '>=3.7'
 - pypi: https://files.pythonhosted.org/packages/37/4b/cd2eec9642781a8f5b2fb9994e3933a7b259ab18e9d49aeede9b5acf6311/tensorboard-2.21.0-py3-none-any.whl
   name: tensorboard
   version: 2.21.0
@@ -10633,11 +10234,6 @@ packages:
   - pytest-cov ; extra == 'test'
   - coverage[toml] ; extra == 'test'
   requires_python: '>=3.9'
-- pypi: https://files.pythonhosted.org/packages/3f/0e/fa3b193432cfc60c93b42f3be03365f5f909d2b3ea410295cf36df739e31/widgetsnbextension-4.0.15-py3-none-any.whl
-  name: widgetsnbextension
-  version: 4.0.15
-  sha256: 8156704e4346a571d9ce73b84bee86a29906c9abfd7223b7228a28899ccf3366
-  requires_python: '>=3.7'
 - pypi: https://files.pythonhosted.org/packages/40/7b/639411281256c84e8111bf6cb9676c44dbf5d8ad4cb042f4359b7e7b9e74/formulaic_contrasts-1.0.0-py3-none-any.whl
   name: formulaic-contrasts
   version: 1.0.0
@@ -10704,6 +10300,224 @@ packages:
   sha256: ed8a17e201abd829ef8da78a0b6f4d51fb99a4cbd0554adbed3309297f964314
   requires_dist:
   - six
+- pypi: https://files.pythonhosted.org/packages/49/78/632c5ece564ce7bdff3015f28bcc0048e65c00ecc718eef0ed61edd36487/scvi_tools-1.5.3-py3-none-any.whl
+  name: scvi-tools
+  version: 1.5.3
+  sha256: 588db6fadaa61f790bc650cbc79fdd8b860f0993ba409de96bb2a53a0451820e
+  requires_dist:
+  - anndata
+  - docrep>=0.3.2
+  - joblib
+  - lightning>=2
+  - ml-collections
+  - mudata
+  - numba>=0.60
+  - numpy
+  - pandas
+  - pyro-ppl
+  - rich
+  - scanpy[skmisc]>=1.11
+  - scikit-learn
+  - scipy
+  - sparse>=0.14
+  - tensorboard
+  - torch
+  - torchmetrics
+  - tqdm
+  - xarray
+  - annbatch[zarrs]>=0.3 ; extra == 'all'
+  - biomart ; extra == 'all'
+  - biopython>=1.81 ; extra == 'all'
+  - boto3 ; extra == 'all'
+  - captum ; extra == 'all'
+  - cell2location ; extra == 'all'
+  - cellxgene-census ; extra == 'all'
+  - dask[array] ; extra == 'all'
+  - decoupler ; extra == 'all'
+  - dvc[s3] ; extra == 'all'
+  - fastcluster ; extra == 'all'
+  - fcswrite ; extra == 'all'
+  - gdown ; extra == 'all'
+  - genomepy ; extra == 'all'
+  - geomloss ; extra == 'all'
+  - gputil ; extra == 'all'
+  - huggingface-hub ; extra == 'all'
+  - hyperopt>=0.2 ; extra == 'all'
+  - igraph ; extra == 'all'
+  - jupyter ; extra == 'all'
+  - lamindb>=1.12.1 ; extra == 'all'
+  - leidenalg ; extra == 'all'
+  - matplotlib ; extra == 'all'
+  - mlflow>=3.9 ; extra == 'all'
+  - muon ; extra == 'all'
+  - nvidia-ml-py ; extra == 'all'
+  - plotnine ; extra == 'all'
+  - pooch ; extra == 'all'
+  - psutil ; extra == 'all'
+  - pynndescent ; extra == 'all'
+  - ray[tune] ; sys_platform != 'win32' and extra == 'all'
+  - readfcs ; extra == 'all'
+  - requests ; extra == 'all'
+  - scib-metrics ; extra == 'all'
+  - scrublet ; extra == 'all'
+  - seaborn ; extra == 'all'
+  - setuptools>=77.0.3,<82 ; extra == 'all'
+  - shap ; extra == 'all'
+  - squidpy>=1.6 ; extra == 'all'
+  - tiledbsoma ; extra == 'all'
+  - tiledbsoma-ml ; extra == 'all'
+  - torch-geometric ; extra == 'all'
+  - torchdata ; extra == 'all'
+  - umap-learn>=0.5 ; extra == 'all'
+  - zarr ; extra == 'all'
+  - hyperopt>=0.2 ; extra == 'autotune'
+  - muon ; extra == 'autotune'
+  - ray[tune] ; sys_platform != 'win32' and extra == 'autotune'
+  - scib-metrics ; extra == 'autotune'
+  - setuptools>=77.0.3,<82 ; extra == 'autotune'
+  - cupy-cuda12x ; extra == 'cuda'
+  - nvidia-nccl-cu12 ; sys_platform == 'linux' and extra == 'cuda'
+  - torchaudio ; extra == 'cuda'
+  - torchvision ; extra == 'cuda'
+  - cupy-cuda13x ; extra == 'cuda13'
+  - nvidia-nccl-cu13 ; sys_platform == 'linux' and extra == 'cuda13'
+  - torchaudio ; extra == 'cuda13'
+  - torchvision ; extra == 'cuda13'
+  - annbatch[zarrs]>=0.3 ; extra == 'dataloaders'
+  - cellxgene-census ; extra == 'dataloaders'
+  - lamindb>=1.12.1 ; extra == 'dataloaders'
+  - tiledbsoma ; extra == 'dataloaders'
+  - tiledbsoma-ml ; extra == 'dataloaders'
+  - torchdata ; extra == 'dataloaders'
+  - geomloss ; extra == 'diagvi'
+  - torch-geometric ; extra == 'diagvi'
+  - fcswrite ; extra == 'file-sharing'
+  - gdown ; extra == 'file-sharing'
+  - pooch ; extra == 'file-sharing'
+  - readfcs ; extra == 'file-sharing'
+  - boto3 ; extra == 'hub'
+  - dvc[s3] ; extra == 'hub'
+  - huggingface-hub ; extra == 'hub'
+  - requests ; extra == 'hub'
+  - captum ; extra == 'interpretability'
+  - decoupler ; extra == 'interpretability'
+  - shap ; extra == 'interpretability'
+  - mlx ; extra == 'metal'
+  - mlx-metal ; extra == 'metal'
+  - torchaudio ; extra == 'metal'
+  - torchvision ; extra == 'metal'
+  - gputil ; extra == 'mlflow'
+  - mlflow>=3.9 ; extra == 'mlflow'
+  - nvidia-ml-py ; extra == 'mlflow'
+  - psutil ; extra == 'mlflow'
+  - biopython>=1.81 ; extra == 'optional'
+  - boto3 ; extra == 'optional'
+  - captum ; extra == 'optional'
+  - dask[array] ; extra == 'optional'
+  - decoupler ; extra == 'optional'
+  - dvc[s3] ; extra == 'optional'
+  - fastcluster ; extra == 'optional'
+  - fcswrite ; extra == 'optional'
+  - gdown ; extra == 'optional'
+  - genomepy ; extra == 'optional'
+  - geomloss ; extra == 'optional'
+  - gputil ; extra == 'optional'
+  - huggingface-hub ; extra == 'optional'
+  - hyperopt>=0.2 ; extra == 'optional'
+  - igraph ; extra == 'optional'
+  - leidenalg ; extra == 'optional'
+  - mlflow>=3.9 ; extra == 'optional'
+  - muon ; extra == 'optional'
+  - nvidia-ml-py ; extra == 'optional'
+  - plotnine ; extra == 'optional'
+  - pooch ; extra == 'optional'
+  - psutil ; extra == 'optional'
+  - pynndescent ; extra == 'optional'
+  - ray[tune] ; sys_platform != 'win32' and extra == 'optional'
+  - readfcs ; extra == 'optional'
+  - requests ; extra == 'optional'
+  - scib-metrics ; extra == 'optional'
+  - setuptools>=77.0.3,<82 ; extra == 'optional'
+  - shap ; extra == 'optional'
+  - torch-geometric ; extra == 'optional'
+  - zarr ; extra == 'optional'
+  - dask[array] ; extra == 'parallel'
+  - zarr ; extra == 'parallel'
+  - cupy ; extra == 'rapids'
+  - rapids-singlecell[rapids] ; extra == 'rapids'
+  - cugraph-cu12>=24 ; extra == 'rapids-cuda12'
+  - cuml-cu12>=24 ; extra == 'rapids-cuda12'
+  - cupy-cuda12x ; extra == 'rapids-cuda12'
+  - rapids-singlecell-cu12[rapids] ; extra == 'rapids-cuda12'
+  - cugraph-cu13>=24 ; extra == 'rapids-cuda13'
+  - cuml-cu13>=24 ; extra == 'rapids-cuda13'
+  - cupy-cuda13x ; extra == 'rapids-cuda13'
+  - rapids-singlecell-cu13[rapids] ; extra == 'rapids-cuda13'
+  - biopython>=1.81 ; extra == 'regseq'
+  - genomepy ; extra == 'regseq'
+  - torch-xla[tpu] ; extra == 'tpu'
+  - annbatch[zarrs]>=0.3 ; extra == 'tutorials'
+  - biomart ; extra == 'tutorials'
+  - biopython>=1.81 ; extra == 'tutorials'
+  - boto3 ; extra == 'tutorials'
+  - captum ; extra == 'tutorials'
+  - cell2location ; extra == 'tutorials'
+  - cellxgene-census ; extra == 'tutorials'
+  - dask[array] ; extra == 'tutorials'
+  - decoupler ; extra == 'tutorials'
+  - dvc[s3] ; extra == 'tutorials'
+  - fastcluster ; extra == 'tutorials'
+  - fcswrite ; extra == 'tutorials'
+  - gdown ; extra == 'tutorials'
+  - genomepy ; extra == 'tutorials'
+  - geomloss ; extra == 'tutorials'
+  - gputil ; extra == 'tutorials'
+  - huggingface-hub ; extra == 'tutorials'
+  - hyperopt>=0.2 ; extra == 'tutorials'
+  - igraph ; extra == 'tutorials'
+  - jupyter ; extra == 'tutorials'
+  - lamindb>=1.12.1 ; extra == 'tutorials'
+  - leidenalg ; extra == 'tutorials'
+  - matplotlib ; extra == 'tutorials'
+  - mlflow>=3.9 ; extra == 'tutorials'
+  - muon ; extra == 'tutorials'
+  - nvidia-ml-py ; extra == 'tutorials'
+  - plotnine ; extra == 'tutorials'
+  - pooch ; extra == 'tutorials'
+  - psutil ; extra == 'tutorials'
+  - pynndescent ; extra == 'tutorials'
+  - ray[tune] ; sys_platform != 'win32' and extra == 'tutorials'
+  - readfcs ; extra == 'tutorials'
+  - requests ; extra == 'tutorials'
+  - scib-metrics ; extra == 'tutorials'
+  - scrublet ; extra == 'tutorials'
+  - seaborn ; extra == 'tutorials'
+  - setuptools>=77.0.3,<82 ; extra == 'tutorials'
+  - shap ; extra == 'tutorials'
+  - squidpy>=1.6 ; extra == 'tutorials'
+  - tiledbsoma ; extra == 'tutorials'
+  - tiledbsoma-ml ; extra == 'tutorials'
+  - torch-geometric ; extra == 'tutorials'
+  - torchdata ; extra == 'tutorials'
+  - umap-learn>=0.5 ; extra == 'tutorials'
+  - zarr ; extra == 'tutorials'
+  requires_python: '>=3.12'
+- pypi: https://files.pythonhosted.org/packages/49/ef/fa0c261c9c27d4c31c6565923040510bc61195b4c1642cdc568b8320919b/pydeseq2-0.7.0-py3-none-any.whl
+  name: pydeseq2
+  version: 0.7.0
+  sha256: e14198de30173940f0cf2048cdf06f2d917f7b3e151fa214b4385ae3f8d40f39
+  requires_dist:
+  - anndata>=0.11
+  - formulaic-contrasts>=0.2
+  - formulaic>=1.0.2
+  - matplotlib>=3.10
+  - numpy>=2.2
+  - pandas>=2.3
+  - scikit-learn>=1.6
+  - scipy>=1.15
+  - scverse-misc>=0.1.8
+  - session-info2
+  requires_python: '>=3.12'
 - pypi: https://files.pythonhosted.org/packages/49/fa/391e437a34e55095173dca5f24070d89cbc233ff85bf1c29c93248c6588d/imageio-2.37.3-py3-none-any.whl
   name: imageio
   version: 2.37.3
@@ -10800,6 +10614,30 @@ packages:
   - pytest-xdist ; extra == 'test-no-images'
   - wurlitzer ; extra == 'test-no-images'
   requires_python: '>=3.11'
+- pypi: https://files.pythonhosted.org/packages/4d/23/e07609cd8925393b2eca3f5b3d25be63e4c919fe777f3f86258fe265df56/gseapy-1.3.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+  name: gseapy
+  version: 1.3.2
+  sha256: 7ed9a324534e5ba38e5f8396e9740649f1853a30827622dc4e5c3086a90a0d26
+  requires_dist:
+  - numpy>=1.13.0
+  - scipy
+  - pandas
+  - matplotlib>=2.2
+  - requests
+  - ruff ; extra == 'dev'
+  - pytest ; extra == 'dev'
+  - pytest-cov ; extra == 'dev'
+  - lxml ; extra == 'dev'
+  - twine>=6.1.0 ; extra == 'dev'
+  - ruff ; extra == 'test'
+  - pytest ; extra == 'test'
+  - pytest-cov ; extra == 'test'
+  - pyyaml ; extra == 'test'
+  - lxml ; extra == 'test'
+  - sphinx ; extra == 'docs'
+  - numpydoc ; extra == 'docs'
+  - sphinx-rtd-theme ; extra == 'docs'
+  requires_python: '>=3.9'
 - pypi: https://files.pythonhosted.org/packages/4f/b0/b6479739f9fc716784a71008322974f3a008c4203d6fff0653050fa93e45/pyvis-0.3.1.tar.gz
   name: pyvis
   version: 0.3.1
@@ -10810,6 +10648,43 @@ packages:
   - ipython>=5.3.0
   - jsonpickle>=1.4.1
   requires_python: '>3.6'
+- pypi: https://files.pythonhosted.org/packages/51/6d/3014112c7f717d1253223faa13b6db3ac3a64ed00ab2a3bc1b942bc9cdd4/polars-1.44.2-py3-none-any.whl
+  name: polars
+  version: 1.44.2
+  sha256: 1bb331f17a40d9d931101533dcd33637b66edc61eb377b07020dac16a0f0377b
+  requires_dist:
+  - polars-runtime-32==1.44.2
+  - polars-runtime-64==1.44.2 ; extra == 'rt64'
+  - polars-runtime-compat==1.44.2 ; extra == 'rtcompat'
+  - polars-cloud>=0.9.0 ; extra == 'polars-cloud'
+  - numpy>=1.16.0 ; extra == 'numpy'
+  - pandas ; extra == 'pandas'
+  - polars[pyarrow] ; extra == 'pandas'
+  - pyarrow>=7.0.0 ; extra == 'pyarrow'
+  - pydantic ; extra == 'pydantic'
+  - fastexcel>=0.9 ; extra == 'calamine'
+  - openpyxl>=3.0.0 ; extra == 'openpyxl'
+  - xlsx2csv>=0.8.0 ; extra == 'xlsx2csv'
+  - xlsxwriter ; extra == 'xlsxwriter'
+  - polars[calamine,openpyxl,xlsx2csv,xlsxwriter] ; extra == 'excel'
+  - adbc-driver-manager[dbapi] ; extra == 'adbc'
+  - adbc-driver-sqlite[dbapi] ; extra == 'adbc'
+  - connectorx>=0.3.2 ; extra == 'connectorx'
+  - sqlalchemy ; extra == 'sqlalchemy'
+  - polars[pandas] ; extra == 'sqlalchemy'
+  - polars[adbc,connectorx,sqlalchemy] ; extra == 'database'
+  - fsspec ; extra == 'fsspec'
+  - deltalake>=1.0.0,!=1.5.* ; extra == 'deltalake'
+  - pyiceberg>=0.9.0 ; extra == 'iceberg'
+  - gevent ; extra == 'async'
+  - cloudpickle ; extra == 'cloudpickle'
+  - matplotlib ; extra == 'graph'
+  - altair>=5.4.0 ; extra == 'plot'
+  - great-tables>=0.8.0 ; extra == 'style'
+  - tzdata ; sys_platform == 'win32' and extra == 'timezone'
+  - cudf-polars-cu12 ; extra == 'gpu'
+  - polars[async,cloudpickle,database,deltalake,excel,fsspec,graph,iceberg,numpy,pandas,plot,pyarrow,pydantic,style,timezone] ; extra == 'all'
+  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/54/20/6aa79ba3570bddd1bf7e951c6123f806751e58e8cce736bad77b2cf348d7/logistro-2.0.1-py3-none-any.whl
   name: logistro
   version: 2.0.1
@@ -10819,22 +10694,17 @@ packages:
   name: sccomposite
   version: 1.0.0
   sha256: 88dc504014e305e26d80cf081e7887bea1b4ef86d94fa9c29c9e1fdbc4a042ff
-- pypi: https://files.pythonhosted.org/packages/56/6d/0d9848617b9f753b87f214f1c682592f7ca42de085f564352f10f0843026/ipywidgets-8.1.8-py3-none-any.whl
-  name: ipywidgets
-  version: 8.1.8
-  sha256: ecaca67aed704a338f88f67b1181b58f821ab5dc89c1f0f5ef99db43c1c2921e
+- pypi: https://files.pythonhosted.org/packages/55/d4/be043cce5bb6f00a34d214432dfb2d052da5a43094f140f26f4f8d97ab7f/sorted_nearest-0.0.42.tar.gz
+  name: sorted-nearest
+  version: 0.0.42
+  sha256: 2a0b9694ff9890e485cd0c0d9de562131d6d0a6f685528e54cc8ddb3158ce7f3
   requires_dist:
-  - comm>=0.1.3
-  - ipython>=6.1.0
-  - traitlets>=4.3.1
-  - widgetsnbextension~=4.0.14
-  - jupyterlab-widgets~=3.0.15
-  - jsonschema ; extra == 'test'
-  - ipykernel ; extra == 'test'
-  - pytest>=3.6.0 ; extra == 'test'
-  - pytest-cov ; extra == 'test'
-  - pytz ; extra == 'test'
-  requires_python: '>=3.7'
+  - numpy
+  - black ; extra == 'dev'
+  - bumpver ; extra == 'dev'
+  - isort ; extra == 'dev'
+  - pip-tools ; extra == 'dev'
+  - pytest ; extra == 'dev'
 - pypi: https://files.pythonhosted.org/packages/57/5b/28365212062939d213802e5e5fe855cdb231e1c2a93254ba1690066504e3/xarray-2026.7.0-py3-none-any.whl
   name: xarray
   version: 2026.7.0
@@ -10887,22 +10757,6 @@ packages:
   name: absl-py
   version: 2.5.0
   sha256: 0f17b89f2a4eaaedc4f28c622998aa690564b3012a396a4ffad0821007fe03ba
-  requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/58/6d/23037a7081a15c2ddfcd788194996bafe5c4cee8532d7e23d5e5beebcfbe/pingouin-0.6.1-py3-none-any.whl
-  name: pingouin
-  version: 0.6.1
-  sha256: 514f2897d7ee354723268551147bbc95849ccec83d6f1dddde1395779c6a7b15
-  requires_dist:
-  - matplotlib
-  - numpy>=1.22.4
-  - pandas>=2.1.1
-  - pandas-flavor
-  - scikit-learn>=1.2.2
-  - scipy>=1.10.0
-  - seaborn
-  - statsmodels>=0.14.1
-  - tabulate
-  - mpmath ; extra == 'extras'
   requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/5d/40/e1e72872c6354b306daef1703549e8e83b4d43cfea356311bf722a043752/setuptools-83.0.0-py3-none-any.whl
   name: setuptools
@@ -10967,45 +10821,17 @@ packages:
   requires_dist:
   - ipywidgets ; extra == 'jupyter'
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/5f/a3/cbf1039c0e0cb1f2cab13deb5cd3e44ecdba17952d3134e5a5ce97330468/scikit_misc-0.5.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
-  name: scikit-misc
-  version: 0.5.2
-  sha256: 87bf054fd37fecb437ba057dc0930b2ff727b9a8d6d4d8959f25e2c626b2fd6c
-  requires_dist:
-  - numpy>=1.26.4
-  - scikit-misc[doc] ; extra == 'all'
-  - scikit-misc[build] ; extra == 'all'
-  - scikit-misc[lint] ; extra == 'all'
-  - scikit-misc[test] ; extra == 'all'
-  - scikit-misc[dev] ; extra == 'all'
-  - numpydoc ; extra == 'doc'
-  - sphinx ; extra == 'doc'
-  - cython ; extra == 'build'
-  - build ; extra == 'build'
-  - spin ; extra == 'build'
-  - meson ; extra == 'build'
-  - meson-python ; extra == 'build'
-  - ninja ; extra == 'build'
-  - ruff ; extra == 'lint'
-  - pytest-cov ; extra == 'test'
-  - wheel ; extra == 'dev'
-  - twine ; extra == 'dev'
-  requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/5f/dd/0c6a5a36ec132665f85e5e33f0480b58cf5aa8af8fbe1d5971410d789558/ncls-0.0.70.tar.gz
-  name: ncls
-  version: 0.0.70
-  sha256: 7d16634a8f57fa79659e9ae7e5cc6edd1e02d5acb0eb57128dbed03e9f4fdd9c
-  requires_dist:
-  - numpy
-  - black ; extra == 'dev'
-  - bumpver ; extra == 'dev'
-  - isort ; extra == 'dev'
-  - pip-tools ; extra == 'dev'
-  - pytest ; extra == 'dev'
 - pypi: https://files.pythonhosted.org/packages/60/02/be4a57b60c7149b55b9e3b3c13f609cd8eb5307c751f22bd8fb8d262e75b/filelock-3.29.7-py3-none-any.whl
   name: filelock
   version: 3.29.7
   sha256: 987db6f789a3a2a59f55081801b2b3697cb97e2a736b5f1a9e99b559285fbc51
+  requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/60/d1/38f3a3405989a89ac18390803e70c6ad7c7760da4f9b83cbeca0c44a0c72/python_dotenv-1.2.4-py3-none-any.whl
+  name: python-dotenv
+  version: 1.2.4
+  sha256: 42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc
+  requires_dist:
+  - click>=5.0 ; extra == 'cli'
   requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/61/1c/fb143b20246a5bc7ed90210dc96a17f1c716ae3cce016c25349e685020d8/reactome2py-3.0.0-py3-none-any.whl
   name: reactome2py
@@ -11031,17 +10857,6 @@ packages:
   version: 0.2.3
   sha256: 7fe67ef4049c5d8ba6154746325dcf7cc0f327f0efa8f2611fc8f64e67510f60
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/6b/a4/bd8ad7d1cf66268219f282d4268b6ba73f8ff51c5fba2c9663adab103615/sorted_nearest-0.0.41.tar.gz
-  name: sorted-nearest
-  version: 0.0.41
-  sha256: bd3ce6cbbc1df9a00e0a8afafe00556f4eaa2499a37fc5901227d0beb10b7298
-  requires_dist:
-  - numpy
-  - black ; extra == 'dev'
-  - bumpver ; extra == 'dev'
-  - isort ; extra == 'dev'
-  - pip-tools ; extra == 'dev'
-  - pytest ; extra == 'dev'
 - pypi: https://files.pythonhosted.org/packages/71/e7/40fb618334dcdf7c5a316c0e7343c5cd82d3d866edc100d98e29bc945ecd/partd-1.4.2-py3-none-any.whl
   name: partd
   version: 1.4.2
@@ -11226,22 +11041,6 @@ packages:
   - scipy>=1.7 ; extra == 'stats'
   - statsmodels>=0.12 ; extra == 'stats'
   requires_python: '>=3.8'
-- pypi: https://files.pythonhosted.org/packages/83/89/35ea267fb12e608529f0df315aff200171e555623cb38b2e4444592ce872/pyranges-0.1.4-py3-none-any.whl
-  name: pyranges
-  version: 0.1.4
-  sha256: 2bcf7de43137ee42ab009cedf40eff12ced26f7889c35c34dd3c848a7bf7fed7
-  requires_dist:
-  - pandas
-  - ncls>=0.0.63
-  - tabulate
-  - sorted-nearest>=0.0.33
-  - natsort
-  - black==24.4.2 ; extra == 'dev'
-  - bumpver ; extra == 'dev'
-  - isort==5.13.2 ; extra == 'dev'
-  - pip-tools ; extra == 'dev'
-  - pytest==7.4.3 ; extra == 'dev'
-  - mypy==1.8.0 ; extra == 'dev'
 - pypi: https://files.pythonhosted.org/packages/86/16/1a8fd2b19544b84575cf84ef7aa3ad4c173b756d5f087c91f85d1b295777/array_api_compat-1.15.0-py3-none-any.whl
   name: array-api-compat
   version: 1.15.0
@@ -11398,6 +11197,50 @@ packages:
   version: 7.1.4
   sha256: 323dc4127934744db5b54eb4924482d7edafbf9554e820d1531c2e08c0e4ef54
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/8f/3f/a886e56baf8eda3d9780949d2b14a0276fc7ffebaea0714366e60810189c/muon-0.2.2-py3-none-any.whl
+  name: muon
+  version: 0.2.2
+  sha256: ffd902588042015b89d515ee8f79f1b6e7ff13bc4813aeffab0432f3ab4f0119
+  requires_dist:
+  - anndata
+  - h5py
+  - matplotlib
+  - mudata
+  - numba
+  - numpy
+  - pandas>=1
+  - protobuf
+  - scanpy
+  - scikit-learn
+  - scverse-misc>=0.1.1
+  - seaborn
+  - session-info2
+  - tqdm
+  - umap-learn
+  - moods-python ; extra == 'atac'
+  - pybedtools ; extra == 'atac'
+  - pysam ; extra == 'atac'
+  - snaptools ; extra == 'atac'
+  - mofapy2 ; extra == 'mofa'
+  - scopen ; extra == 'scopen'
+  requires_python: '>=3.12'
+- pypi: https://files.pythonhosted.org/packages/8f/78/84ae36d012e38bddf2de9406866debc1da616bf3acdfaa64ea30ec879b32/mudata-0.4.2-py3-none-any.whl
+  name: mudata
+  version: 0.4.2
+  sha256: d28fa86fc1e9cad4a87fc700702a5ffd71f66388e5bc115e9eda10709e5e267b
+  requires_dist:
+  - anndata>=0.11
+  - h5py
+  - legacy-api-wrap
+  - numpy
+  - packaging>=24.2
+  - pandas>=1.4
+  - scipy
+  - scverse-misc[settings]>=0.1.5
+  - session-info2
+  - fsspec ; extra == 'io'
+  - zarr ; extra == 'io'
+  requires_python: '>=3.12'
 - pypi: https://files.pythonhosted.org/packages/8f/eb/461d5f167b6f5c7d97696f397c82f82e3480e003fce3f0a1cd1dd26e2eb2/typeguard-4.6.0-py3-none-any.whl
   name: typeguard
   version: 4.6.0
@@ -11478,6 +11321,15 @@ packages:
   - pytest-mpl ; extra == 'test-extras'
   - pytest-randomly ; extra == 'test-extras'
   requires_python: '>=3.11,!=3.14.1'
+- pypi: https://files.pythonhosted.org/packages/a0/d9/88cc0cf807e96e2b24d564ea76513f5e76107b9010087f502c741d452934/anndata2ri-3.1.0-py3-none-any.whl
+  name: anndata2ri
+  version: 3.1.0
+  sha256: 02e5ef0b98de58e56e5c2ab963edaba750cce05c71b761e48a01d2233011dea9
+  requires_dist:
+  - anndata
+  - rpy2>=3.5.2
+  - tzlocal
+  requires_python: '>=3.13'
 - pypi: https://files.pythonhosted.org/packages/a1/08/dca0082dd2a194acb93e5457e73455388e2e2ca464a2672449a9ddbb679d/orjson-3.11.9-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
   name: orjson
   version: 3.11.9
@@ -11649,11 +11501,6 @@ packages:
   - pylint>=2.6.0 ; extra == 'dev'
   - pyink ; extra == 'dev'
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/ab/b5/36c712098e6191d1b4e349304ef73a8d06aed77e56ceaac8c0a306c7bda1/jupyterlab_widgets-3.0.16-py3-none-any.whl
-  name: jupyterlab-widgets
-  version: 3.0.16
-  sha256: 45fa36d9c6422cf2559198e4db481aa243c7a32d9926b500781c830c80f7ecf8
-  requires_python: '>=3.7'
 - pypi: https://files.pythonhosted.org/packages/b2/e6/94145d714402fd5ade00b5661f2d0ab981219e07f7db9bfa16786cdb9c04/pynndescent-0.6.0-py3-none-any.whl
   name: pynndescent
   version: 0.6.0
@@ -11789,36 +11636,46 @@ packages:
   requires_dist:
   - numpy>=1.21.2
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/c0/53/06e32c4a6431efd4df0ff4465777c635809f5811e78de8d5f5f4b931f50c/muon-0.1.7-py3-none-any.whl
-  name: muon
-  version: 0.1.7
-  sha256: e14387714478a6ddd4ce8584262078c469d7c90683c9e0c90ee4a4ba9484a007
+- pypi: https://files.pythonhosted.org/packages/c2/e9/fd490dce621b6777856abb26084f4b870f3cc0ae4abd15d75617e07ae49d/scikit_misc-0.5.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
+  name: scikit-misc
+  version: 0.5.3
+  sha256: a98c7507c40436419c5f743adceb155d500cc555e05048a59acea7874e700912
   requires_dist:
-  - numpy
-  - pandas
-  - matplotlib
-  - seaborn
-  - h5py
-  - anndata
-  - scanpy
-  - scikit-learn
-  - umap-learn
-  - numba
-  - protobuf
-  - tqdm
-  - mudata
-  - pybedtools ; extra == 'atac'
-  - pysam ; extra == 'atac'
-  - sphinx>=4.0 ; extra == 'docs'
-  - pydata-sphinx-theme==0.8.1 ; extra == 'docs'
-  - sphinx-book-theme==0.3.3 ; extra == 'docs'
-  - readthedocs-sphinx-search ; extra == 'docs'
-  - nbsphinx ; extra == 'docs'
-  - sphinx-automodapi ; extra == 'docs'
-  - pytest ; extra == 'test'
-  - flake8 ; extra == 'test'
-  - mofapy2 ; extra == 'test'
+  - numpy>=1.26.4
+  - scikit-misc[doc] ; extra == 'all'
+  - scikit-misc[build] ; extra == 'all'
+  - scikit-misc[lint] ; extra == 'all'
+  - scikit-misc[test] ; extra == 'all'
+  - scikit-misc[dev] ; extra == 'all'
+  - numpydoc ; extra == 'doc'
+  - sphinx ; extra == 'doc'
+  - cython ; extra == 'build'
+  - build ; extra == 'build'
+  - spin ; extra == 'build'
+  - meson ; extra == 'build'
+  - meson-python ; extra == 'build'
+  - ninja ; extra == 'build'
+  - ruff ; extra == 'lint'
+  - pytest-cov ; extra == 'test'
+  - wheel ; extra == 'dev'
+  - twine ; extra == 'dev'
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/c3/55/298e9b3b864a198234997e87a1471c1b17d7f3546ace6d18fb5cf1ce24b2/ipywidgets-8.1.9-py3-none-any.whl
+  name: ipywidgets
+  version: 8.1.9
+  sha256: f2b8cbcaae10252b809fbe4d7470db75c09b769a32cbf816d20e5ca6d3c5a79d
+  requires_dist:
+  - comm>=0.1.3
+  - ipython>=6.1.0
+  - traitlets>=4.3.1
+  - widgetsnbextension~=4.0.16
+  - jupyterlab-widgets~=3.0.17
+  - jsonschema ; extra == 'test'
+  - ipykernel ; extra == 'test'
+  - pytest>=3.6.0 ; extra == 'test'
+  - pytest-cov ; extra == 'test'
+  - pytz ; extra == 'test'
+  requires_python: '>=3.7'
 - pypi: https://files.pythonhosted.org/packages/c3/a2/c7f6ebf546f8f644edf0f999aa98ece106986a77a7b922316bf6414ff825/torchmetrics-1.9.0-py3-none-any.whl
   name: torchmetrics
   version: 1.9.0
@@ -12000,23 +11857,6 @@ packages:
   requires_dist:
   - stdlib-list
   requires_python: '>=3.6'
-- pypi: https://files.pythonhosted.org/packages/cd/d7/324b9bdd6fa89fefb4765494dd20d76c06d0f4f0aa8e46233e122c9f9f21/scverse_misc-0.1.1-py3-none-any.whl
-  name: scverse-misc
-  version: 0.1.1
-  sha256: d402e470a6921c110ab44a63f2e606204d6f6ef25626a3cb2d7b567832148369
-  requires_dist:
-  - session-info2
-  - typing-extensions ; python_full_version < '3.13'
-  - anndata ; extra == 'datasets'
-  - pooch ; extra == 'datasets'
-  - pyyaml ; extra == 'datasets'
-  - tqdm ; extra == 'datasets'
-  - pydantic-settings ; extra == 'settings'
-  - python-dotenv ; extra == 'settings'
-  - spatialdata ; extra == 'spatialdata'
-  - pydocstring-rs>=0.1.13 ; extra == 'sphinx'
-  - sphinx>=9 ; extra == 'sphinx'
-  requires_python: '>=3.12'
 - pypi: https://files.pythonhosted.org/packages/ce/36/0b805d8c485f872f65a509cbe3b58a5d0d17bee855333b54a150c79d3061/fonttools-4.63.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
   name: fonttools
   version: 4.63.0
@@ -12249,56 +12089,6 @@ packages:
   - zstandard ; python_full_version < '3.14' and extra == 'test-full'
   - tqdm ; extra == 'tqdm'
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/e6/49/3cdde968eafa66e848b034675994d9cc693a45f9b1132de3011676b86474/rapids_singlecell_cu13-0.15.2-cp312-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
-  name: rapids-singlecell-cu13
-  version: 0.15.2
-  sha256: 5ff86aa9266a8c4f570436fff2fc80859e3e44077a9c77b89c84c7387e14e7e3
-  requires_dist:
-  - anndata>=0.10.0
-  - scanpy>=1.10.0
-  - numpy>=1.17.0
-  - scipy>=1.4
-  - pandas
-  - natsort
-  - scikit-misc>=0.1.3
-  - scikit-learn
-  - matplotlib>=3.4
-  - tqdm
-  - statsmodels>=0.12.0
-  - scikit-image
-  - docrep
-  - cupy-cuda13x ; extra == 'rapids'
-  - cudf-cu13>=25.10 ; extra == 'rapids'
-  - cuml-cu13>=25.10 ; extra == 'rapids'
-  - cugraph-cu13>=25.10 ; extra == 'rapids'
-  - cuvs-cu13>=25.10 ; extra == 'rapids'
-  - sphinx>=4.5.0 ; extra == 'doc'
-  - sphinx-copybutton ; extra == 'doc'
-  - nbsphinx>=0.8.12 ; extra == 'doc'
-  - myst-nb ; extra == 'doc'
-  - sphinx-design ; extra == 'doc'
-  - sphinx-tabs ; extra == 'doc'
-  - sphinxext-opengraph ; extra == 'doc'
-  - sphinxcontrib-bibtex ; extra == 'doc'
-  - scanpydoc[theme,typehints]>=0.9.4 ; extra == 'doc'
-  - dask ; extra == 'doc'
-  - pytest ; extra == 'doc'
-  - pytest ; extra == 'test-minimal'
-  - pytest-cov ; extra == 'test-minimal'
-  - pytest-timeout ; extra == 'test-minimal'
-  - pytest-rerunfailures ; extra == 'test-minimal'
-  - anyio ; extra == 'test-minimal'
-  - pooch ; extra == 'test-minimal'
-  - profimp ; extra == 'test-minimal'
-  - scanpy>=1.10.0 ; extra == 'test-minimal'
-  - bbknn ; extra == 'test-minimal'
-  - decoupler ; extra == 'test-minimal'
-  - fast-array-utils ; extra == 'test-minimal'
-  - rapids-singlecell[test-minimal] ; extra == 'test'
-  - igraph ; extra == 'test'
-  - hatch-vcs ; extra == 'dev'
-  - pre-commit ; extra == 'dev'
-  requires_python: '>=3.12,<3.15'
 - pypi: https://files.pythonhosted.org/packages/e6/db/1d45fc908dab926fe572c7f523ec7a20cb672e1451dc0c8bf9c542c0997d/snapatac2-2.10.0-cp313-cp313-manylinux_2_28_x86_64.whl
   name: snapatac2
   version: 2.10.0
@@ -12571,6 +12361,11 @@ packages:
   - torchvision>=0.16.0,<1.0 ; extra == 'dev'
   - uvicorn ; extra == 'dev'
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/e9/24/ed9982657c446dd5491b089370eea196725673570cfc61f7225a9fdd7ef0/polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+  name: polars-runtime-32
+  version: 1.44.2
+  sha256: a1bafb441e99199a62c63bf1bbdc0ea09ee9776dbac2bf31452b5000fb1df2f7
+  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/e9/4b/9cc373120658a2516aa5f6dcdde631c95d714b876d29ad8f8e009d793f3f/dask-2026.1.1-py3-none-any.whl
   name: dask
   version: 2026.1.1
@@ -12653,6 +12448,27 @@ packages:
   - scikit-image>=0.23.1 ; extra == 'scrublet'
   - scikit-misc>=0.5.1 ; extra == 'skmisc'
   requires_python: '>=3.12'
+- pypi: https://files.pythonhosted.org/packages/ea/26/d56ed48a917f06a997f738140bde92150c0fed4d5571653044c4abbe2292/scverse_misc-0.1.10-py3-none-any.whl
+  name: scverse-misc
+  version: 0.1.10
+  sha256: 35a2cd24c24a057dfd6329f4a15a344bb43b3ecf75da59fff672808fc098a95e
+  requires_dist:
+  - session-info2
+  - typing-extensions ; python_full_version < '3.13'
+  - anndata ; extra == 'datasets'
+  - pooch ; extra == 'datasets'
+  - pyyaml ; extra == 'datasets'
+  - tqdm ; extra == 'datasets'
+  - pydantic ; extra == 'logging'
+  - rich ; extra == 'rich'
+  - pydantic-settings ; extra == 'settings'
+  - python-dotenv ; extra == 'settings'
+  - spatialdata ; extra == 'spatialdata'
+  - jinja2 ; extra == 'sphinx'
+  - pydocstring-rs>=0.4.1 ; extra == 'sphinx'
+  - scverse-doc ; extra == 'sphinx'
+  - sphinx>=9 ; extra == 'sphinx'
+  requires_python: '>=3.12'
 - pypi: https://files.pythonhosted.org/packages/ea/28/aad6d6b63085766c994cf50f2e1f7bd514bd20eb149ad15477db8339420a/fast_array_utils-1.4.1-py3-none-any.whl
   name: fast-array-utils
   version: 1.4.1
@@ -12669,6 +12485,17 @@ packages:
   - scipy>=1.13 ; extra == 'sparse'
   - packaging ; extra == 'testing'
   requires_python: '>=3.12'
+- pypi: https://files.pythonhosted.org/packages/eb/69/0622c51819e36f51a1f28b21ca7f2d973ddb81d3bdf807c23181c90f07e2/ncls-0.0.71.tar.gz
+  name: ncls
+  version: 0.0.71
+  sha256: 6aab15b42511dcf606d809cde4652db4f2086391f8db6079c03eaf8610f37bfc
+  requires_dist:
+  - numpy
+  - black ; extra == 'dev'
+  - bumpver ; extra == 'dev'
+  - isort ; extra == 'dev'
+  - pip-tools ; extra == 'dev'
+  - pytest ; extra == 'dev'
 - pypi: https://files.pythonhosted.org/packages/ec/dd/96da98f892250475bdf2328112d7468abdd4acc7b902b6af23f4ed958ea0/pytz-2026.2-py2.py3-none-any.whl
   name: pytz
   version: '2026.2'
@@ -12783,43 +12610,30 @@ packages:
   - typing-extensions~=4.12
   - grpcio-tools>=1.82.1 ; extra == 'protobuf'
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/f3/7c/d74a56d5afae8e91924aad91cba621b286a05307e88569ecab666b3055b3/polars-1.43.1-py3-none-any.whl
-  name: polars
-  version: 1.43.1
-  sha256: f6ecd9184956f46442ddfcf6185423401475bbeffea59e238de8b9ecedacf16c
+- pypi: https://files.pythonhosted.org/packages/f3/b4/b855a08195794af6cc6c5106b0ce136b72de889ec0ae4ccc94c479f568d2/rapids_singlecell_cu13-0.18.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+  name: rapids-singlecell-cu13
+  version: 0.18.1
+  sha256: 9ffe440f59eac45464803d55766162ac32c5efc2b1f50d4f68d8bf63ef6bf699
   requires_dist:
-  - polars-runtime-32==1.43.1
-  - polars-runtime-64==1.43.1 ; extra == 'rt64'
-  - polars-runtime-compat==1.43.1 ; extra == 'rtcompat'
-  - polars-cloud>=0.4.0 ; extra == 'polars-cloud'
-  - numpy>=1.16.0 ; extra == 'numpy'
-  - pandas ; extra == 'pandas'
-  - polars[pyarrow] ; extra == 'pandas'
-  - pyarrow>=7.0.0 ; extra == 'pyarrow'
-  - pydantic ; extra == 'pydantic'
-  - fastexcel>=0.9 ; extra == 'calamine'
-  - openpyxl>=3.0.0 ; extra == 'openpyxl'
-  - xlsx2csv>=0.8.0 ; extra == 'xlsx2csv'
-  - xlsxwriter ; extra == 'xlsxwriter'
-  - polars[calamine,openpyxl,xlsx2csv,xlsxwriter] ; extra == 'excel'
-  - adbc-driver-manager[dbapi] ; extra == 'adbc'
-  - adbc-driver-sqlite[dbapi] ; extra == 'adbc'
-  - connectorx>=0.3.2 ; extra == 'connectorx'
-  - sqlalchemy ; extra == 'sqlalchemy'
-  - polars[pandas] ; extra == 'sqlalchemy'
-  - polars[adbc,connectorx,sqlalchemy] ; extra == 'database'
-  - fsspec ; extra == 'fsspec'
-  - deltalake>=1.0.0,!=1.5.* ; extra == 'deltalake'
-  - pyiceberg>=0.7.1 ; extra == 'iceberg'
-  - gevent ; extra == 'async'
-  - cloudpickle ; extra == 'cloudpickle'
-  - matplotlib ; extra == 'graph'
-  - altair>=5.4.0 ; extra == 'plot'
-  - great-tables>=0.8.0 ; extra == 'style'
-  - tzdata ; sys_platform == 'win32' and extra == 'timezone'
-  - cudf-polars-cu12 ; extra == 'gpu'
-  - polars[async,cloudpickle,database,deltalake,excel,fsspec,graph,iceberg,numpy,pandas,plot,pyarrow,pydantic,style,timezone] ; extra == 'all'
-  requires_python: '>=3.10'
+  - anndata>=0.12.14
+  - docrep
+  - natsort
+  - numpy>=1.26
+  - pandas
+  - scanpy>=1.10.0
+  - scikit-image
+  - scikit-learn
+  - scikit-misc>=0.1.3
+  - scipy>=1.12,!=1.17.0
+  - scverse-misc[settings]>=0.1.3
+  - statsmodels>=0.12.0
+  - tqdm
+  - cudf-cu13>=25.12 ; extra == 'rapids'
+  - cugraph-cu13>=25.12 ; extra == 'rapids'
+  - cuml-cu13>=25.12 ; extra == 'rapids'
+  - cupy-cuda13x[ctk]>=14 ; extra == 'rapids'
+  - cuvs-cu13>=25.12 ; extra == 'rapids'
+  requires_python: '>=3.12,<3.15'
 - pypi: https://files.pythonhosted.org/packages/f4/4e/afc8c31605cb8be1d3bb4438c4d979daa104dab6306cd2b87abe9c3a7299/narwhals-2.23.0-py3-none-any.whl
   name: narwhals
   version: 2.23.0
@@ -12919,21 +12733,6 @@ packages:
   - trove-classifiers>=2024.10.12 ; extra == 'tests'
   - defusedxml ; extra == 'xmp'
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/f8/15/bdda076de129fce9fa06993d3f1a6b7a68fcd3d48d32e970c6f18be6e88c/mudata-0.3.10-py3-none-any.whl
-  name: mudata
-  version: 0.3.10
-  sha256: 28f9ed72346b6157c6de5bc1b1b3d735fc64a8d1dd6f778fb1d126e6ba790b65
-  requires_dist:
-  - anndata>=0.10.8
-  - h5py
-  - numpy
-  - pandas>=1.4
-  - scipy
-  - scverse-misc>=0.0.3,<=0.1.1
-  - session-info2
-  - fsspec ; extra == 'io'
-  - zarr ; extra == 'io'
-  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/fb/12/5911ae3eeec47800503a238d971e51722ccea5feb8569b735184d5fcdbc0/toolz-1.1.0-py3-none-any.whl
   name: toolz
   version: 1.1.0
@@ -12946,6 +12745,22 @@ packages:
   requires_dist:
   - colorama ; sys_platform == 'win32'
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/fc/35/738c2a5db160e58c90ab0ad73f77ad1c1f82fa7e2dbaca01b5a04dbc1c00/pingouin-0.7.0-py3-none-any.whl
+  name: pingouin
+  version: 0.7.0
+  sha256: 6ad8cee3f498d1c15deb74996264961b9bfaf126382847570b090ad5ac1b621f
+  requires_dist:
+  - matplotlib>=3.10.1
+  - numpy>=2.2.2
+  - pandas>=2.3.0
+  - pandas-flavor
+  - scikit-learn>=1.6.1
+  - scipy>=1.15.0
+  - seaborn>=0.13.2
+  - statsmodels>=0.14.5
+  - tabulate
+  - mpmath ; extra == 'extras'
+  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/fc/75/0576b03f7889ad25b5385b4f6c69e0543713425a6f193b056c9b0a2e65ce/formulaic-1.2.2-py3-none-any.whl
   name: formulaic
   version: 1.2.2

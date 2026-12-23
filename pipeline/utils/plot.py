@@ -231,7 +231,7 @@ def plot_umap(
     )
     assert isinstance(adata.obs, pd.DataFrame)
 
-    idx = np.random.permutation(adata.n_obs)
+    idx = np.random.default_rng(0).permutation(adata.n_obs)
     plot_adata = AnnData(obs=adata.obs.iloc[idx].copy())
     plot_adata.obsm["X_umap"] = adata.obsm["X_umap"][idx].copy()
 
@@ -317,6 +317,7 @@ def plot_dotplot(
     adata: AnnData, series_name: str, target_genes_dict: Dict[str, List[str]], group: str, 
     filter_dict: Optional[dict] = None,
     project: Optional[str] = None,
+    name: Optional[str] = None,
     is_pseudobulk: bool = False,
 ) -> None:
     if filter_dict is None:
@@ -334,7 +335,10 @@ def plot_dotplot(
     if project is not None:
         dotplots_dir = os.path.join(dotplots_dir, project)
 
-    dotplots_dir = os.path.join(dotplots_dir, "_".join([series_name, suffix]))
+    if name is not None:
+        dotplots_dir = os.path.join(dotplots_dir, name)
+    else:
+        dotplots_dir = os.path.join(dotplots_dir, "_".join([series_name, suffix]))
     os.makedirs(
         dotplots_dir,
         exist_ok=True,

@@ -10,9 +10,9 @@ os.environ["MKL_NUM_THREADS"] = str(CPU_CORE_COUNT)
 import cupy as cp
 import numpy as np
 import pandas as pd
+import rapids_singlecell as rsc
 import scvi
 import scanpy as sc
-import rapids_singlecell as rsc
 from anndata import AnnData
 from scipy.sparse import csr_matrix
 from pipeline.utils import plot
@@ -25,8 +25,8 @@ sc.settings.n_jobs = CPU_CORE_COUNT
 
 if __name__ == "__main__":
     pre_h5ad_dir = find_env_dir("PRE_H5AD")
-    MAIN_SERIES = "pbmc_human"
-    SUB_SERIES = ""
+    MAIN_SERIES = "ibd_human_crohn"
+    SUB_SERIES = "stromal"
     SPECIES = "human"
     leiden_resolution = 3.5
     only_cpu = False
@@ -42,8 +42,7 @@ if __name__ == "__main__":
     loaded_adata = sc.read_h5ad(file)
 
     if not only_cpu:
-        assert isinstance(loaded_adata.X, csr_matrix)
-        loaded_adata.X = loaded_adata.X.astype(np.float32)
+        loaded_adata.X = csr_matrix(loaded_adata.X, dtype=np.float32)
         rsc.get.anndata_to_GPU(loaded_adata)
 
     # Cell and gene filtering
@@ -56,6 +55,9 @@ if __name__ == "__main__":
             # Marking mitochondrial and ribosomal genes
             mt_genes = extract_mt_genes(species=SPECIES)
             mt_mask = adata.var.index.isin(mt_genes)
+            if not mt_mask.any():
+                raise ValueError("No MT gene matched var_names, check species and gene identifiers")
+
             ribo_mask = adata.var.index.str.upper().str.startswith(("RPS", "RPL"))
 
             adata.var["mt"] = np.asarray(mt_mask, dtype=bool)

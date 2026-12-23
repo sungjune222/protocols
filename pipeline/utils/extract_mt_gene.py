@@ -2,7 +2,7 @@ import os
 import re
 from pipeline.utils.env import find_env_dir
 
-def extract_mt_genes(species, mt_seqnames=["NC_005089.1", "MT", "chrM"]):
+def extract_mt_genes(species, mt_seqnames=["NC_012920.1", "NC_005089.1", "MT", "chrM"]):
     root_dir = find_env_dir("ROOT_DIR")
     if species.lower() == "mouse":
         gtf_path = os.path.join(root_dir, "references", "raw", "GCF_000001635.27_GRCm39_genomic.gtf")
@@ -34,7 +34,9 @@ def extract_mt_genes(species, mt_seqnames=["NC_005089.1", "MT", "chrM"]):
                     mt_genes.add(gene_name)
                 else:
                     nuclear_genes.add(gene_name)
-
+    if not mt_genes:
+        raise ValueError(f"No mitochondrial genes in {gtf_path}, check contig names")
+    
     ambiguous_genes = mt_genes.intersection(nuclear_genes)
     
     if ambiguous_genes:

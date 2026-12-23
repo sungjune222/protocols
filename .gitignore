@@ -1,4 +1,6 @@
 .env
+*.json
+*.html
 *.png
 *.svg
 *.h5

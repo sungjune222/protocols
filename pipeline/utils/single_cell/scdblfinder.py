@@ -83,10 +83,14 @@ def main():
     if "barcode" not in singlets.columns:
         raise ValueError(f"'barcode' column not found in {args.singlets}")
 
-    singlet_barcodes = singlets["barcode"].astype(str)
-    singlet_set = set(singlet_barcodes)
-
-    keep_mask = adata.obs_names.astype(str).isin(singlet_set)
+    singlet_barcodes = pd.Index(singlets["barcode"])
+    if (singlet_barcodes.hasnans or not singlet_barcodes.is_unique
+            or not adata.obs_names.is_unique):
+        raise ValueError("Missing or duplicate barcodes")
+    missing = singlet_barcodes.difference(adata.obs_names)
+    if len(missing):
+        raise ValueError(f"{len(missing)} singlets absent from input H5")
+    keep_mask = adata.obs_names.isin(singlet_barcodes)
     adata_clean = adata[keep_mask].copy()
 
     if adata_clean.n_obs == 0:

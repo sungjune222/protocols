@@ -1,13 +1,13 @@
 run_cellchat <- function(
   h5ad_file,
   species,
-  data_dir = "CLUSTERED_DATA",
+  data_dir = "CLUSTERED_H5AD",
   group_key = "leiden",
   sample_key = "sample",
   min_cells = 100
 ) {
   if (missing(species)) {
-    stop("Error: 'species' argument is required. Please specify 'mouse' or 'human'")
+    stop("Error: please specify species between 'mouse' or 'human'")
   }
 
   species <- match.arg(species, choices = c("mouse", "human"))

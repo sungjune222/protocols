@@ -33,8 +33,10 @@ def nonzero_axes(matrix) -> tuple[np.ndarray, np.ndarray]:
     peaks = np.zeros(matrix.n_vars, dtype=bool)
     for chunk, start, end in matrix.chunked_X(1000):
         chunk = chunk.tocsr()
+        chunk.eliminate_zeros()
+        
         cells[start:end] = np.diff(chunk.indptr) > 0
-        peaks[np.unique(chunk.indices)] = True
+        peaks[chunk.indices] = True
     return cells, peaks
 
 def write_bed(regions: list[str], path: Path) -> None:

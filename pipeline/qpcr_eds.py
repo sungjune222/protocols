@@ -97,7 +97,7 @@ for gene in target_genes:
 
     # Welch's ANOVA
     anova = pg.welch_anova(dv="dCt", between="group", data=qpcr_gene)
-    anova_p_val = anova["p-unc"].values[0]
+    anova_p_val = anova["p_unc"].values[0]
 
     other_groups = sorted([g for g in unique_groups if g != ctrl_name])
     control_vals = qpcr_gene[qpcr_gene["group"] == ctrl_name]["dCt"]
@@ -110,7 +110,7 @@ for gene in target_genes:
 
         # Control vs Others (Welch's t-test)
         ttest = pg.ttest(control_vals, group_vals, correction=True) #type: ignore
-        ttest_p_val = ttest["p-val"].values[0]
+        ttest_p_val = ttest["p_val"].values[0]
         ttest_p_values.append(ttest_p_val)
         comparisons_ordered.append(group)
     
